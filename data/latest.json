@@ -1,337 +1,1602 @@
 {
-  "generatedAt": "2026-11-23T07:13:18.634Z",
+  "generatedAt": "2026-11-30T07:15:28.553Z",
   "window": {
-    "start": "2026-11-16T07:13:17.670Z",
-    "end": "2026-11-23T07:13:17.670Z",
+    "start": "2026-11-23T07:15:27.303Z",
+    "end": "2026-11-30T07:15:27.303Z",
     "label": "Ultimos 7 dias"
   },
   "source": {
     "name": "datos.gob.es API",
-    "url": "https://datos.gob.es/apidata/catalog/dataset/modified/begin/2026-11-16T07:13Z/end/2026-11-23T07:13Z.json?_sort=-modified&_pageSize=50&_page=0"
+    "url": "https://datos.gob.es/apidata/catalog/dataset/modified/begin/2026-11-23T07:15Z/end/2026-11-30T07:15Z.json?_sort=-modified&_pageSize=50&_page=0"
   },
   "summary": {
-    "totalReviewed": 7,
-    "topScore": 23,
+    "totalReviewed": 24,
+    "topScore": 100,
     "topFormats": [
       {
-        "label": "SIN DATO",
-        "count": 7
+        "label": "JSON",
+        "count": 24
+      },
+      {
+        "label": "CSV",
+        "count": 24
+      },
+      {
+        "label": "XLSX",
+        "count": 20
+      },
+      {
+        "label": "XML",
+        "count": 9
       }
     ],
     "topThemes": [
       {
-        "label": "Hacienda",
-        "count": 7
+        "label": "Turismo",
+        "count": 16
       },
       {
-        "label": "Economia",
+        "label": "Medio Ambiente",
+        "count": 6
+      },
+      {
+        "label": "Cultura Ocio",
+        "count": 5
+      },
+      {
+        "label": "Energia",
         "count": 4
-      },
-      {
-        "label": "Comercio",
-        "count": 1
       }
     ],
-    "headline": "Se han detectado 7 datasets recientes con SIN DATO como formato dominante."
+    "headline": "Se han detectado 24 datasets recientes con JSON como formato dominante."
   },
   "items": [
     {
-      "id": "https://sede.agenciatributaria.gob.es/Sede/estadisticas/ventas-empleo-salarios-declaraciones-tributarias/avance-ventas-interiores-trimestrales.html",
-      "title": "Avance de Ventas Interiores en Grandes Empresas y Pymes",
-      "description": "El objeto de la publicación Avance de Ventas Interiores en Grandes Empresas y Pymes es, a partir de toda la información disponible del SII, obtener dos indicadores adelantados de las ventas interiores de la estadística trimestral de Ventas, Empleo y Salarios en las declaraciones tributarias.",
-      "issued": "mar, 02 abr 2024 22:00:00 GMT+0000",
-      "modified": "mar, 17 nov 2026 23:00:00 GMT+0000",
-      "publisher": "EA0028512",
-      "spatial": "España",
-      "themes": [
-        "Economia",
-        "Hacienda"
-      ],
-      "keywords": [
-        "Grandes empresas",
-        "Pymes",
-        "SII",
-        "Ventas"
-      ],
-      "formats": [
-        "SIN DATO"
-      ],
-      "datasetUrl": "https://datos.gob.es/catalogo/ea0028512-avance-de-ventas-interiores-en-grandes-empresas-y-pymes",
-      "distributions": [
-        {
-          "title": "Última publicación",
-          "accessUrl": "https://sede.agenciatributaria.gob.es/static_files/AEAT/Estudios/Estadisticas/Informes_Estadisticos/Informes_Ventas/Avance_VI_trimestrales/Informe_avance_VESGEP.pdf",
-          "format": "SIN DATO",
-          "identifier": ""
-        },
-        {
-          "title": "Avance de Ventas Interiores en Grandes Empresas y Pymes",
-          "accessUrl": "https://sede.agenciatributaria.gob.es/Sede/estadisticas/ventas-empleo-salarios-declaraciones-tributarias/avance-ventas-interiores-trimestrales.html",
-          "format": "SIN DATO",
-          "identifier": ""
-        }
-      ],
-      "score": 23,
-      "notes": [
-        "Tematicas detectadas: Economia, Hacienda.",
-        "Publicador: EA0028512.",
-        "Cobertura geografica principal: España."
-      ]
-    },
-    {
-      "id": "https://sede.agenciatributaria.gob.es/Sede/estadisticas/observatorio-margenes-empresariales/observatorio-margenes-empresariales.html",
-      "title": "Observatorio de márgenes empresariales",
-      "description": "El Observatorio de márgenes empresariales es un proyecto conjunto del Ministerio de Asuntos Económicos y Transformación Digital, el Banco de España y la Agencia Tributaria que tiene como objetivo disponer de información para el seguimiento y el análisis de los márgenes empresariales.\n\nEn esta web se ofrecen varias bases de datos, anuales y trimestrales, procedentes del Impuesto sobre Sociedades y de los modelos de IVA y retenciones sobre rendimientos del trabajo. En el caso del Impuesto sobre Sociedades, se proporciona una selección de variables de la Cuenta de Pérdidas y Ganancias. De las declaraciones del IVA y de retenciones sobre rendimientos del trabajo se facilitan cifras de ventas totales (interiores, exportaciones) y compras totales (interiores, importaciones), en el primer caso, y de masa salarial y perceptores de salarios, en el segundo.\n\nLa población objeto de estudio en cada año son todas aquellas empresas no financieras que tengan declaraciones del Impuesto sobre Sociedades, del IVA y de retenciones por rendimientos del trabajo. Tan solo se excluyen algunas actividades con un alto porcentaje de operaciones exentas a efectos del IVA. Las actividades se clasifican a dos dígitos de la CNAE, excepto en el comercio mayorista y minorista (tres dígitos y en algún caso a cuatro) y algunas agrupaciones especiales.",
-      "issued": "lun, 03 jul 2023 22:00:00 GMT+0000",
-      "modified": "mié, 18 nov 2026 23:00:00 GMT+0000",
-      "publisher": "EA0028512",
-      "spatial": "España",
-      "themes": [
-        "Economia",
-        "Hacienda"
-      ],
-      "keywords": [
-        "Empresa",
-        "IVA",
-        "Retenciones sobre rendimientos de trabajo",
-        "Sociedades"
-      ],
-      "formats": [
-        "SIN DATO"
-      ],
-      "datasetUrl": "https://datos.gob.es/catalogo/ea0028512-observatorio-de-margenes-empresariales",
-      "distributions": [
-        {
-          "title": "Datos anuales y trimestrales",
-          "accessUrl": "https://sede.agenciatributaria.gob.es/Sede/estadisticas/observatorio-margenes-empresariales/observatorio-margenes-empresariales.html",
-          "format": "SIN DATO",
-          "identifier": ""
-        }
-      ],
-      "score": 23,
-      "notes": [
-        "Tematicas detectadas: Economia, Hacienda.",
-        "Publicador: EA0028512.",
-        "Cobertura geografica principal: España."
-      ]
-    },
-    {
-      "id": "https://sede.agenciatributaria.gob.es/Sede/estadisticas/ventas-empleos-salarios-declaraciones-tributarias/ventas-diarias.html",
-      "title": "Ventas diarias (Información semanal SII)",
-      "description": "La estadística recoge el nivel y la evolución diaria de las ventas que realizan las empresas incluidas en el sistema de Suministro Inmediato de Información (SII).\nDesde su entrada en vigor este sistema ha permitido disponer de datos de ventas con mayor actualidad, diarios frente a los datos mensuales o trimestrales característicos de las declaraciones del IVA. Los obligados a cumplimentar sus obligaciones tributarias a través del SII son las Grandes Empresas (aquellas con un volumen de operaciones en el año anterior superior a 6 millones de euros), los grupos del IVA y las empresas inscritas en el Registro de Devolución Mensual. Las ventas diarias suponen alrededor del 70% del total de ventas interiores del conjunto de contribuyentes del IVA (el porcentaje es superior si se considera el volumen de operaciones total declarado).\nLa publicación está compuesta por un informe y por las series históricas desde el 1 de julio de 2017. A partir de estas últimas, convenientemente tratadas, se proporciona una señal de la coyuntura económica, que complementa y anticipa la información de ventas contenida en los informes de recaudación tributaria y en la estadística mensual de Ventas, Empleo y Salarios en las Grandes Empresas (VESGE) y en la trimestral de Ventas, Empleo y Salarios en Grandes Empresas y Pymes (VESGEP).",
-      "issued": "mar, 21 dic 2021 23:00:00 GMT+0000",
-      "modified": "mar, 17 nov 2026 23:00:00 GMT+0000",
-      "publisher": "EA0028512",
-      "spatial": "España",
-      "themes": [
-        "Economia",
-        "Hacienda"
-      ],
-      "keywords": [
-        "SII",
-        "Suministro Inmediato de Información",
-        "Ventas SII"
-      ],
-      "formats": [
-        "SIN DATO"
-      ],
-      "datasetUrl": "https://datos.gob.es/catalogo/ea0028512-ventas-diarias-informacion-semanal-sii",
-      "distributions": [
-        {
-          "title": "Ventas diarias Seguimiento semanal",
-          "accessUrl": "https://sede.agenciatributaria.gob.es/Sede/estadisticas/ventas-empleos-salarios-declaraciones-tributarias/ventas-diarias.html",
-          "format": "SIN DATO",
-          "identifier": ""
-        }
-      ],
-      "score": 23,
-      "notes": [
-        "Tematicas detectadas: Economia, Hacienda.",
-        "Publicador: EA0028512.",
-        "Cobertura geografica principal: España."
-      ]
-    },
-    {
-      "id": "https://sede.agenciatributaria.gob.es/Sede/estadisticas/anuario-estadistico.html",
-      "title": "Anuario estadístico ",
-      "description": "El producto, “Anuario Estadístico”, pone a disposición de los usuarios interesados a través de la sede electrónica de la Agencia Tributaria, una aplicación web que permite al usuario definir y construir sus propias tablas, realizar gráficos a partir de esas tablas y realizar exportaciones de los datos a Excel o formato csv para poder integrarlo en sus propios estudios.　\nLos datos estadísticos que se difunden mediante esta aplicación corresponden a IRPF, Patrimonio, Sociedades, IVA y Mercado de trabajo; y su principal novedad radica en el cambio de filosofía de la producción estadística desde una perspectiva estática y anual por modelo a una dinámica y plurianual de varios modelos, proporcionando al usuario un catálogo de variables económicas agregadas, y unas variables de clasificación comunes a los diferentes impuestos. 　\nLos datos que se muestran son datos de las principales magnitudes publicadas en las estadísticas anuales difundidas en la sede electrónica de la AEAT, agrupados por año y ya sometidos a tratamiento de secreto estadístico. 　\n\n",
-      "issued": "mié, 10 abr 2019 22:00:00 GMT+0000",
-      "modified": "mar, 17 nov 2026 23:00:00 GMT+0000",
-      "publisher": "EA0028512",
-      "spatial": "España",
-      "themes": [
-        "Hacienda"
-      ],
-      "keywords": [
-        "IVa",
-        "Mercado de tranbjo",
-        "Renta",
-        "Sociedades",
-        "pensiones",
-        "salarios"
-      ],
-      "formats": [
-        "SIN DATO"
-      ],
-      "datasetUrl": "https://datos.gob.es/catalogo/ea0028512-anuario-estadistico",
-      "distributions": [
-        {
-          "title": "Exportación masiva de datos",
-          "accessUrl": "https://sede.agenciatributaria.gob.es/Sede/estadisticas/anuario-estadistico/acceso-descarga-masiva-datos.html",
-          "format": "SIN DATO",
-          "identifier": ""
-        },
-        {
-          "title": "Documentación",
-          "accessUrl": "https://sede.agenciatributaria.gob.es/Sede/estadisticas/anuario-estadistico.html",
-          "format": "SIN DATO",
-          "identifier": ""
-        },
-        {
-          "title": "Acceso a la aplicación",
-          "accessUrl": "https://www2.agenciatributaria.gob.es/jrubik-viewer",
-          "format": "SIN DATO",
-          "identifier": ""
-        }
-      ],
-      "score": 19,
-      "notes": [
-        "Tiene varias distribuciones, senal de dataset mantenido o explotable.",
-        "Tematicas detectadas: Hacienda.",
-        "Publicador: EA0028512.",
-        "Cobertura geografica principal: España."
-      ]
-    },
-    {
-      "id": "ea0028512-flash-de-ventas-interiores-diarias",
-      "title": "Flash de Ventas Interiores Diarias",
-      "description": "Esta publicación se presenta como un avance de una semana sobre el Informe de Seguimiento de Ventas Diarias en lo concerniente a ventas interiores, donde además se aporta información de su componente de ciclo tendencia, así como la variación de ésta en el muy corto plazo. Ello favorece la detección temprana de cambios en la facturación, así como una mejor visualización de la evolución subyacente de la misma.\n\nLa publicación está compuesta por un informe que presenta el ajuste de las series para el total de ramas de actividad y para el total sin las ramas de comportamiento más volátil (las asociadas a la energía y financieras, fundamentalmente) desde el 1 de julio de 2017. La metodología de ajuste (ver la metodología para un mayor detalle) proporciona una señal de muy corto plazo de la coyuntura económica, que complementa y anticipa la información de ventas interiores contenida en el Informe de Seguimiento de Ventas Diarias.\n",
-      "issued": "mar, 14 oct 2025 22:00:00 GMT+0000",
-      "modified": "mar, 17 nov 2026 23:00:00 GMT+0000",
-      "publisher": "EA0028512",
+      "id": "https://datos.canarias.es/catalogos/estadisticas/dataset/urn-sdmx-org-sdmx-infomodel-codelist-codelist-istac-cl_itv_categorias_vehiculos",
+      "title": "Clasificación de categorías de vehículos de las inspecciones ITV (ISTAC: CL_ITV_CATEGORIAS_VEHICULOS)",
+      "description": "Esta clasificación cubre las principales categorías de vehículos según la fecha y frecuencia de las inspecciones técnicas periódicas de acuerdo con lo establecido en el Real Decreto 920/2017, de 23 de octubre, por el que se regula la inspección técnica de vehículos.",
+      "issued": "vie, 31 oct 2025 08:13:32 GMT+0000",
+      "modified": "lun, 23 nov 2026 12:58:49 GMT+0000",
+      "publisher": "A05003423",
       "spatial": "Sin dato",
       "themes": [
+        "Ciencia Tecnologia",
         "Comercio",
+        "Cultura Ocio",
+        "Demografia",
+        "Deporte",
         "Economia",
-        "Hacienda"
+        "Educacion",
+        "Empleo",
+        "Energia",
+        "Hacienda",
+        "Industria",
+        "Legislacion Justicia",
+        "Medio Ambiente",
+        "Medio Rural Pesca",
+        "Salud",
+        "Sector Publico",
+        "Seguridad",
+        "Sociedad Bienestar",
+        "Transporte",
+        "Turismo",
+        "Urbanismo Infraestructuras",
+        "Vivienda"
       ],
-      "keywords": [],
+      "keywords": [
+        "Clasificación",
+        "Codelist"
+      ],
       "formats": [
-        "SIN DATO"
+        "JSON",
+        "XML",
+        "XLSX",
+        "CSV"
       ],
-      "datasetUrl": "https://datos.gob.es/catalogo/ea0028512-flash-de-ventas-interiores-diarias",
+      "datasetUrl": "https://datos.gob.es/catalogo/a05003423-clasificacion-de-categorias-de-vehiculos-de-las-inspecciones-itv-istac-cl_itv_categorias_vehiculos",
       "distributions": [
         {
-          "title": "Base de datos",
-          "accessUrl": "https://sede.agenciatributaria.gob.es/Sede/estadisticas/ventas-empleo-salarios-declaraciones-tributarias/flash-vid.html",
+          "title": "Clasificación. ISTAC:CL_ITV_CATEGORIAS_VEHICULOS (JSON)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/structural-resources/v1.0/codelists/ISTAC/CL_ITV_CATEGORIAS_VEHICULOS/01.001/codes.json?fields=+description",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Clasificación. ISTAC:CL_ITV_CATEGORIAS_VEHICULOS (TSV)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/structural-resources/v1.0/codelists/ISTAC/CL_ITV_CATEGORIAS_VEHICULOS/01.001/codes.tsv?fields=+description",
           "format": "SIN DATO",
           "identifier": ""
         },
         {
-          "title": "Informe Flash Ventas Interiores Diarias",
-          "accessUrl": "https://sede.agenciatributaria.gob.es/static_files/AEAT/Estudios/Estadisticas/Informes_Estadisticos/Informes_Ventas/Flash_VI_diarias/Flash_VId.pdf",
+          "title": "Clasificación. ISTAC:CL_ITV_CATEGORIAS_VEHICULOS (XML)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/structural-resources/v1.0/codelists/ISTAC/CL_ITV_CATEGORIAS_VEHICULOS/01.001/codes.xml?fields=+description",
+          "format": "XML",
+          "identifier": ""
+        },
+        {
+          "title": "Clasificación. ISTAC:CL_ITV_CATEGORIAS_VEHICULOS (XLSX)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/structural-resources/v1.0/codelists/ISTAC/CL_ITV_CATEGORIAS_VEHICULOS/01.001/codes.xlsx?fields=+description",
+          "format": "XLSX",
+          "identifier": ""
+        },
+        {
+          "title": "Clasificación. ISTAC:CL_ITV_CATEGORIAS_VEHICULOS (CSV)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/structural-resources/v1.0/codelists/ISTAC/CL_ITV_CATEGORIAS_VEHICULOS/01.001/codes.csv?fields=+description",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Clasificación. ISTAC:CL_ITV_CATEGORIAS_VEHICULOS (HTML)",
+          "accessUrl": "https://www3.gobiernodecanarias.org/aplicaciones/appsistac/activos-semanticos/codelists/codelists/ISTAC/CL_ITV_CATEGORIAS_VEHICULOS/01.001/detail",
           "format": "SIN DATO",
           "identifier": ""
         }
       ],
-      "score": 16,
+      "score": 100,
       "notes": [
-        "Tematicas detectadas: Comercio, Economia, Hacienda.",
-        "Publicador: EA0028512."
+        "Incluye formatos reutilizables para prototipos y analisis.",
+        "Tiene varias distribuciones, senal de dataset mantenido o explotable.",
+        "Tematicas detectadas: Ciencia Tecnologia, Comercio, Cultura Ocio.",
+        "Publicador: A05003423."
       ]
     },
     {
-      "id": "ea0028512-estadistica-de-comercio-exterior",
-      "title": "Estadística de Comercio Exterior",
-      "description": "Se facilita información estadística, incluida en el Plan Estadístico Nacional, y obligatoria por distintos reglamentos comunitarios.\nBajo la denominación de \"Estadísticas de Comercio Exterior\" se incluyen:\n- Informes mensuales, anuarios estadísticos y las posiciones sometidas a confidencialidad (artículo 11 del Reglamento UE 638/2004) actualizados mensualmente y mostrados en formato PDF.\n- Ficheros resúmenes y ficheros de máxima desagregación de datos mensuales y anuales, en formato TXT comprimidos, para la descarga de datos estadísticos.\n- A partir de 2013, en formato excel y con carácter mensual, un resumen de los ficheros estadísticos publicados.",
-      "issued": "mié, 19 ene 2000 23:00:00 GMT+0000",
-      "modified": "lun, 16 nov 2026 23:00:00 GMT+0000",
-      "publisher": "EA0028512",
-      "spatial": "España",
+      "id": "[]",
+      "title": "Administración Pública en Asturias: personal de las administraciones estatal, regional y local",
+      "description": "Información sobre el personal al servicio de las Administraciones Públicas en Asturias, que incluye entre otros:\n \n- Compatibilidades públicas y privadas de los/as empleados/as públicos/as de la Administración Autonómica del Principado de Asturias.\n\n- Estadísticas de empleo de la Administración del Principado de Asturias, sus organismos y entes públicos.\n\n- Número total de empleados/as por tipo de Administración. Se entiende como empleados/as a aquellas personas en situación administrativa de servicio activo durante la fecha de referencia en las diferentes AAPP (Administración del Estado, Administración Autonómica, Administración Local y Universidades). No se incluyen altos cargos ni el personal laboral con contrato de trabajo de duración determinada no superior a seis meses.\n\n- Relación de personas empleadas públicas con carácter fijo (personal funcionario o laboral) en la Administración Autonómica que desempeñan puestos en cobertura provisional, a fecha de 25 de agosto de 2025.\n\nNOTA: El HTML proporciona acceso a un formulario en el que, tras realizar una búsqueda, podemos visualizar la información de diferentes maneras y descargarla en los formatos PC-Axis, XLSX y CSV.",
+      "issued": "mié, 06 may 2020 22:00:00 GMT+0000",
+      "modified": "lun, 23 nov 2026 23:00:00 GMT+0000",
+      "publisher": "A03002951",
+      "spatial": "Sin dato",
       "themes": [
-        "Hacienda"
+        "Empleo",
+        "Sector Publico"
       ],
-      "keywords": [],
+      "keywords": [
+        "Administración central",
+        "Administración local",
+        "Administración pública",
+        "Administración regional",
+        "Funcionario",
+        "Función pública"
+      ],
       "formats": [
-        "SIN DATO"
+        "JSON",
+        "CSV",
+        "XLSX",
+        "XML"
       ],
-      "datasetUrl": "https://datos.gob.es/catalogo/ea0028512-estadistica-de-comercio-exterior",
+      "datasetUrl": "https://datos.gob.es/catalogo/a03002951-aapp-asturias-personal",
       "distributions": [
         {
-          "title": "Metodología",
-          "accessUrl": "https://sede.agenciatributaria.gob.es/Sede/estadisticas/estadisticas-comercio-exterior/metodologia.html",
+          "title": "Compatibilidades del personal público de la Administración Autonómica del Principado de Asturias",
+          "accessUrl": "https://descargas.asturias.es/asturias/opendata/SectorPublico/PersonalPrincipado/dataset-compatibilidades-personal-admon.json",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Compatibilidades del personal público de la Administración Autonómica del Principado de Asturias",
+          "accessUrl": "https://descargas.asturias.es/asturias/opendata/SectorPublico/PersonalPrincipado/dataset-compatibilidades-personal-admon.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Estadísticas del personal al servicio de la Administración Autonómica del Principado de Asturias 2025",
+          "accessUrl": "https://descargas.asturias.es/asturias/opendata/SectorPublico/PersonalPrincipado/estadisticas-empleados-APA2025.xlsx",
+          "format": "XLSX",
+          "identifier": ""
+        },
+        {
+          "title": "Personal fijo en puestos de cobertura provisional en la Administración Autonómica a fecha de 25/08/2025",
+          "accessUrl": "https://descargas.asturias.es/asturias/opendata/SectorPublico/PersonalPrincipado/Puestos-cobert-prov-25-08-2025.ods",
           "format": "SIN DATO",
           "identifier": ""
         },
         {
-          "title": "Calendario de difusión",
-          "accessUrl": "https://sede.agenciatributaria.gob.es/Sede/estadisticas/estadisticas-comercio-exterior/calendario-publicacion.html",
-          "format": "SIN DATO",
+          "title": "Estadísticas del personal al servicio de la Administración Autonómica del Principado de Asturias 2023",
+          "accessUrl": "https://descargas.asturias.es/asturias/opendata/SectorPublico/PersonalPrincipado/estadisticas-empleados-APA2023.xlsx",
+          "format": "XLSX",
           "identifier": ""
         },
         {
-          "title": "Estadísticas: series mensuales",
-          "accessUrl": "https://sede.agenciatributaria.gob.es/Sede/estadisticas/estadisticas-comercio-exterior.html",
-          "format": "SIN DATO",
+          "title": "Personal fijo en puestos de cobertura provisional en la Administración Autonómica a fecha de 25/08/2025",
+          "accessUrl": "https://descargas.asturias.es/asturias/opendata/SectorPublico/PersonalPrincipado/Puestos-cobert-prov-25-08-2025.xlsx",
+          "format": "XLSX",
           "identifier": ""
         }
       ],
-      "score": 15,
+      "score": 68,
       "notes": [
+        "Incluye formatos reutilizables para prototipos y analisis.",
         "Tiene varias distribuciones, senal de dataset mantenido o explotable.",
-        "Tematicas detectadas: Hacienda.",
-        "Publicador: EA0028512.",
-        "Cobertura geografica principal: España."
+        "Tematicas detectadas: Empleo, Sector Publico.",
+        "Publicador: A03002951."
       ]
     },
     {
-      "id": "https://sede.agenciatributaria.gob.es/Sede/datosabiertos/catalogo/hacienda/Estadistica_del_Impuesto_sobre_Matriculacion_de_Vehiculos_Automoviles.shtml",
-      "title": "Estadística del Impuesto de Matriculación",
-      "description": "Publicación estadística basada en las declaraciones del modelo 576, Impuesto Especial sobre determinados medios de transporte (IEDMT), que se debe presentar obligatoriamente de forma telemática, con la primera matriculación definitiva en España de automóviles nuevos o usados, accionados a motor para circular por vías o terrenos píublicos.\nLa información se clasifica desde distintas perspectivas: epígrafe, tipo de combustible, ciilindrada, Comunidad Autónoma y tramos de base imponible equivalente al valor del vehículo en el momento de su adquisición.\nLa información, que se presenta en un avance mensual y una estadística anaul, aporta un enfoque más tributario a información que en gran medida ya aparece recogida y puesta a disposición del público desde otros organismos.",
-      "issued": "sáb, 31 dic 2005 23:00:00 GMT+0000",
-      "modified": "lun, 16 nov 2026 23:00:00 GMT+0000",
-      "publisher": "EA0028512",
-      "spatial": "España",
+      "id": "a03002951-fauna-asturias",
+      "title": "Fauna de Asturias",
+      "description": "Información sobre la fauna en Asturias relativa a:\n\n- especies singulares\n- especies vulnerables\n- especies de especial interés\n- especies en peligro de extinción\n- especies sensibles a la alteración de su hábitat\n- censo de aves acuáticas invernantes\n",
+      "issued": "mié, 10 jul 2024 22:00:00 GMT+0000",
+      "modified": "mié, 25 nov 2026 23:00:00 GMT+0000",
+      "publisher": "A03002951",
+      "spatial": "Sin dato",
       "themes": [
-        "Hacienda"
+        "Medio Ambiente"
       ],
-      "keywords": [],
+      "keywords": [
+        "Asturias Medio Rural y Pesca",
+        "Degradación del medio ambiente",
+        "Especie protegida",
+        "Fauna",
+        "HVDS",
+        "SADEI"
+      ],
       "formats": [
-        "SIN DATO"
+        "XLSX",
+        "XML",
+        "CSV",
+        "JSON"
       ],
-      "datasetUrl": "https://datos.gob.es/catalogo/ea0028512-estadistica-del-impuesto-de-matriculacion",
+      "datasetUrl": "https://datos.gob.es/catalogo/a03002951-fauna-asturias",
       "distributions": [
         {
-          "title": "Estadística (avances mensuales)",
-          "accessUrl": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/matriculaciones/mes/home.html",
+          "title": "Especies de la fauna vertebrada de especial interés",
+          "accessUrl": "https://descargas.asturias.es/asturias/opendata/MedioAmbiente/Fauna/FaunaInteresEspecial.ods",
           "format": "SIN DATO",
           "identifier": ""
         },
         {
-          "title": "Todas las publicaciones",
-          "accessUrl": "https://sede.agenciatributaria.gob.es/Sede/datosabiertos/catalogo/hacienda/Estadistica_del_Impuesto_sobre_Matriculacion_de_Vehiculos_Automoviles.shtml",
+          "title": "Censo de aves acuáticas invernantes en Asturias",
+          "accessUrl": "https://descargas.asturias.es/asturias/opendata/MedioAmbiente/Fauna/CensoAvesAcuaticas.xlsx",
+          "format": "XLSX",
+          "identifier": ""
+        },
+        {
+          "title": "Especies sensibles a la alteración de su hábitat",
+          "accessUrl": "https://descargas.asturias.es/asturias/opendata/MedioAmbiente/Fauna/FaunaSensibleHabitat.xml",
+          "format": "XML",
+          "identifier": ""
+        },
+        {
+          "title": "Especies de la fauna vertebrada de especial interés",
+          "accessUrl": "https://descargas.asturias.es/asturias/opendata/MedioAmbiente/Fauna/FaunaInteresEspecial.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Especies de la fauna vertebrada en peligro de extinción",
+          "accessUrl": "https://descargas.asturias.es/asturias/opendata/MedioAmbiente/Fauna/FaunaPeligroExtincion.json",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Catálogo de especies singulares de la fauna vertebrada",
+          "accessUrl": "https://descargas.asturias.es/asturias/opendata/MedioAmbiente/Fauna/FaunaEspeciesSingulares.xml",
+          "format": "XML",
+          "identifier": ""
+        }
+      ],
+      "score": 68,
+      "notes": [
+        "Incluye formatos reutilizables para prototipos y analisis.",
+        "Tiene varias distribuciones, senal de dataset mantenido o explotable.",
+        "Tematicas detectadas: Medio Ambiente.",
+        "Publicador: A03002951."
+      ]
+    },
+    {
+      "id": "https://datos.canarias.es/catalogos/estadisticas/dataset/urn-siemac-org-siemac-metamac-infomodel-statisticalresources-dataset-istac-c00022a_000004",
+      "title": "Energía eléctrica según producción bruta, demanda interior y consumo final. Islas de Canarias por periodos",
+      "description": "Este conjunto de datos proporciona información sobre la energía eléctrica según la producción bruta en régimen ordinario (de origen térmico), la demanda interior (medida en barras de central) y el consumo final en cada una de las islas de Canarias. Datos mensuales y anuales desde el año 1991.",
+      "issued": "jue, 21 sep 2023 20:28:11 GMT+0000",
+      "modified": "mié, 25 nov 2026 10:39:05 GMT+0000",
+      "publisher": "A05003423",
+      "spatial": "Sin dato",
+      "themes": [
+        "Energia"
+      ],
+      "keywords": [
+        "Cubo estadístico",
+        "Statistical cube"
+      ],
+      "formats": [
+        "JSON",
+        "XLSX",
+        "XML",
+        "CSV"
+      ],
+      "datasetUrl": "https://datos.gob.es/catalogo/a05003423-energia-electrica-segun-produccion-bruta-demanda-interior-y-consumo-final-islas-de-canarias-por-periodos",
+      "distributions": [
+        {
+          "title": "Cubo estadístico. ISTAC:C00022A_000004 (JSONSTAT)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/C00022A_000004/1.59.jsonstat",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Cubo estadístico. ISTAC:C00022A_000004 (JSON)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/C00022A_000004/1.59.json",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Cubo estadístico. ISTAC:C00022A_000004 (XLSX)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/C00022A_000004/1.59.xlsx",
+          "format": "XLSX",
+          "identifier": ""
+        },
+        {
+          "title": "Cubo estadístico. ISTAC:C00022A_000004 (XML)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/C00022A_000004/1.59.xml",
+          "format": "XML",
+          "identifier": ""
+        },
+        {
+          "title": "Cubo estadístico. ISTAC:C00022A_000004 (TSV)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/C00022A_000004/1.59.tsv",
           "format": "SIN DATO",
           "identifier": ""
         },
         {
-          "title": "Estadística del año 2025",
-          "accessUrl": "https://sede.agenciatributaria.gob.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/matriculaciones/2025/home.html",
-          "format": "SIN DATO",
-          "identifier": ""
-        },
-        {
-          "title": "Metodología",
-          "accessUrl": "https://sede.agenciatributaria.gob.es/Sede/estadisticas/estadisticas-impuesto/impuesto-matriculacion-vehiculos-automoviles/metodologia.html",
+          "title": "Cubo estadístico. ISTAC:C00022A_000004 (HTML)",
+          "accessUrl": "https://www3.gobiernodecanarias.org/istac/statistical-visualizer/visualizer/data.html?resourceType=dataset&agencyId=ISTAC&resourceId=C00022A_000004&version=1.59",
           "format": "SIN DATO",
           "identifier": ""
         }
       ],
-      "score": 15,
+      "score": 64,
       "notes": [
+        "Incluye formatos reutilizables para prototipos y analisis.",
+        "Tiene varias distribuciones, senal de dataset mantenido o explotable.",
+        "Tematicas detectadas: Energia.",
+        "Publicador: A05003423."
+      ]
+    },
+    {
+      "id": "https://datos.canarias.es/catalogos/estadisticas/dataset/urn-siemac-org-siemac-metamac-infomodel-statisticalresources-dataset-istac-e30051a_000006",
+      "title": "Índice de precios industriales según actividad económica. España y Canarias por meses. (Base 2021)",
+      "description": "Índice de precios industriales desglosado por secciones y divisiones de actividad industrial, según CNAE-2009. Permite la comparación con los datos nacionales por secciones y para aquellas divisiones cubiertas por el IPRI en la Comunidad Autónoma de Canarias, a partir del año 2018.",
+      "issued": "mié, 24 sep 2025 06:58:39 GMT+0000",
+      "modified": "mar, 24 nov 2026 08:25:21 GMT+0000",
+      "publisher": "A05003423",
+      "spatial": "Sin dato",
+      "themes": [
+        "Economia",
+        "Industria"
+      ],
+      "keywords": [
+        "Cubo estadístico",
+        "Statistical cube"
+      ],
+      "formats": [
+        "JSON",
+        "CSV",
+        "XML",
+        "XLSX"
+      ],
+      "datasetUrl": "https://datos.gob.es/catalogo/a05003423-indice-de-precios-industriales-segun-actividad-economica-espana-y-canarias-por-meses-base-2021",
+      "distributions": [
+        {
+          "title": "Cubo estadístico. ISTAC:E30051A_000006 (JSONSTAT)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E30051A_000006/1.16.jsonstat",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Cubo estadístico. ISTAC:E30051A_000006 (CSV)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E30051A_000006/1.16.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Cubo estadístico. ISTAC:E30051A_000006 (TSV)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E30051A_000006/1.16.tsv",
+          "format": "SIN DATO",
+          "identifier": ""
+        },
+        {
+          "title": "Cubo estadístico. ISTAC:E30051A_000006 (XML)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E30051A_000006/1.16.xml",
+          "format": "XML",
+          "identifier": ""
+        },
+        {
+          "title": "Cubo estadístico. ISTAC:E30051A_000006 (JSON)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E30051A_000006/1.16.json",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Cubo estadístico. ISTAC:E30051A_000006 (HTML)",
+          "accessUrl": "https://www3.gobiernodecanarias.org/istac/statistical-visualizer/visualizer/data.html?resourceType=dataset&agencyId=ISTAC&resourceId=E30051A_000006&version=1.16",
+          "format": "SIN DATO",
+          "identifier": ""
+        }
+      ],
+      "score": 64,
+      "notes": [
+        "Incluye formatos reutilizables para prototipos y analisis.",
+        "Tiene varias distribuciones, senal de dataset mantenido o explotable.",
+        "Tematicas detectadas: Economia, Industria.",
+        "Publicador: A05003423."
+      ]
+    },
+    {
+      "id": "https://datos.canarias.es/catalogos/estadisticas/dataset/urn-siemac-org-siemac-metamac-infomodel-statisticalresources-dataset-istac-e30051a_000005",
+      "title": "Índice de precios industriales según destinos económicos de los bienes. España y comunidades autónomas por meses. (Base 2021)",
+      "description": "Índice de precios industriales desglosado según destinos económicos de los bienes. Permite la comparación con los datos nacionales y de otras comunidades autónomas.",
+      "issued": "vie, 01 mar 2024 08:58:18 GMT+0000",
+      "modified": "mar, 24 nov 2026 08:25:30 GMT+0000",
+      "publisher": "A05003423",
+      "spatial": "Sin dato",
+      "themes": [
+        "Economia",
+        "Industria"
+      ],
+      "keywords": [
+        "Cubo estadístico",
+        "Statistical cube"
+      ],
+      "formats": [
+        "XLSX",
+        "CSV",
+        "JSON",
+        "XML"
+      ],
+      "datasetUrl": "https://datos.gob.es/catalogo/a05003423-indice-de-precios-industriales-segun-destinos-economicos-de-los-bienes-espana-y-comunidades-autonomas-por-meses-base-2021",
+      "distributions": [
+        {
+          "title": "Cubo estadístico. ISTAC:E30051A_000005 (XLSX)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E30051A_000005/1.34.xlsx",
+          "format": "XLSX",
+          "identifier": ""
+        },
+        {
+          "title": "Cubo estadístico. ISTAC:E30051A_000005 (CSV)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E30051A_000005/1.34.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Cubo estadístico. ISTAC:E30051A_000005 (HTML)",
+          "accessUrl": "https://www3.gobiernodecanarias.org/istac/statistical-visualizer/visualizer/data.html?resourceType=dataset&agencyId=ISTAC&resourceId=E30051A_000005&version=1.34",
+          "format": "SIN DATO",
+          "identifier": ""
+        },
+        {
+          "title": "Cubo estadístico. ISTAC:E30051A_000005 (JSON)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E30051A_000005/1.34.json",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Cubo estadístico. ISTAC:E30051A_000005 (XML)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E30051A_000005/1.34.xml",
+          "format": "XML",
+          "identifier": ""
+        },
+        {
+          "title": "Cubo estadístico. ISTAC:E30051A_000005 (TSV)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E30051A_000005/1.34.tsv",
+          "format": "SIN DATO",
+          "identifier": ""
+        }
+      ],
+      "score": 64,
+      "notes": [
+        "Incluye formatos reutilizables para prototipos y analisis.",
+        "Tiene varias distribuciones, senal de dataset mantenido o explotable.",
+        "Tematicas detectadas: Economia, Industria.",
+        "Publicador: A05003423."
+      ]
+    },
+    {
+      "id": "https://datos.canarias.es/catalogos/estadisticas/dataset/urn-siemac-org-siemac-metamac-infomodel-statisticalresources-dataset-istac-c00015a_000002",
+      "title": "Precio medio según tipos de carburantes. Islas de Canarias por semanas",
+      "description": "Este conjunto de datos proporciona información de los precios medios de venta al público de los combustibles de automoción (gasolinas y gasóleo) en las estaciones de servicio para cada una de las islas de Canarias. Datos semanales desde 2003.",
+      "issued": "jue, 21 sep 2023 21:22:01 GMT+0000",
+      "modified": "mié, 25 nov 2026 10:56:42 GMT+0000",
+      "publisher": "A05003423",
+      "spatial": "Sin dato",
+      "themes": [
+        "Energia"
+      ],
+      "keywords": [
+        "Cubo estadístico",
+        "Statistical cube"
+      ],
+      "formats": [
+        "JSON",
+        "XML",
+        "CSV",
+        "XLSX"
+      ],
+      "datasetUrl": "https://datos.gob.es/catalogo/a05003423-precio-medio-segun-tipos-de-carburantes-islas-de-canarias-por-semanas",
+      "distributions": [
+        {
+          "title": "Cubo estadístico. ISTAC:C00015A_000002 (JSONSTAT)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/C00015A_000002/1.148.jsonstat",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Cubo estadístico. ISTAC:C00015A_000002 (XML)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/C00015A_000002/1.148.xml",
+          "format": "XML",
+          "identifier": ""
+        },
+        {
+          "title": "Cubo estadístico. ISTAC:C00015A_000002 (CSV)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/C00015A_000002/1.148.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Cubo estadístico. ISTAC:C00015A_000002 (JSON)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/C00015A_000002/1.148.json",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Cubo estadístico. ISTAC:C00015A_000002 (HTML)",
+          "accessUrl": "https://www3.gobiernodecanarias.org/istac/statistical-visualizer/visualizer/data.html?resourceType=dataset&agencyId=ISTAC&resourceId=C00015A_000002&version=1.148",
+          "format": "SIN DATO",
+          "identifier": ""
+        },
+        {
+          "title": "Cubo estadístico. ISTAC:C00015A_000002 (TSV)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/C00015A_000002/1.148.tsv",
+          "format": "SIN DATO",
+          "identifier": ""
+        }
+      ],
+      "score": 64,
+      "notes": [
+        "Incluye formatos reutilizables para prototipos y analisis.",
+        "Tiene varias distribuciones, senal de dataset mantenido o explotable.",
+        "Tematicas detectadas: Energia.",
+        "Publicador: A05003423."
+      ]
+    },
+    {
+      "id": "https://datos.canarias.es/catalogos/estadisticas/dataset/urn-siemac-org-siemac-metamac-infomodel-statisticalresources-dataset-istac-c00022a_000007",
+      "title": "Producción neta de electricidad según fuentes de energía y sistemas eléctricos. Canarias por periodos",
+      "description": "Este conjunto de datos proporciona información de carácter mensual sobre la producción neta de electricidad según fuentes de energía en cada uno de los sistemas eléctricos de Canarias.  \nLa producción neta de electricidad se define como la producción bruta de electricidad menos la energía eléctrica absorbida por los equipos de generación auxiliares y las pérdidas que se producen en los transformadores de los generadores principales. Este concepto se conoce también como producción en barras de central.",
+      "issued": "jue, 21 sep 2023 21:22:19 GMT+0000",
+      "modified": "mié, 25 nov 2026 10:42:41 GMT+0000",
+      "publisher": "A05003423",
+      "spatial": "Sin dato",
+      "themes": [
+        "Energia"
+      ],
+      "keywords": [
+        "Cubo estadístico",
+        "Statistical cube"
+      ],
+      "formats": [
+        "XLSX",
+        "CSV",
+        "JSON",
+        "XML"
+      ],
+      "datasetUrl": "https://datos.gob.es/catalogo/a05003423-produccion-neta-de-electricidad-segun-fuentes-de-energia-y-sistemas-electricos-canarias-por-periodos",
+      "distributions": [
+        {
+          "title": "Cubo estadístico. ISTAC:C00022A_000007 (XLSX)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/C00022A_000007/1.44.xlsx",
+          "format": "XLSX",
+          "identifier": ""
+        },
+        {
+          "title": "Cubo estadístico. ISTAC:C00022A_000007 (CSV)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/C00022A_000007/1.44.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Cubo estadístico. ISTAC:C00022A_000007 (JSONSTAT)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/C00022A_000007/1.44.jsonstat",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Cubo estadístico. ISTAC:C00022A_000007 (HTML)",
+          "accessUrl": "https://www3.gobiernodecanarias.org/istac/statistical-visualizer/visualizer/data.html?resourceType=dataset&agencyId=ISTAC&resourceId=C00022A_000007&version=1.44",
+          "format": "SIN DATO",
+          "identifier": ""
+        },
+        {
+          "title": "Cubo estadístico. ISTAC:C00022A_000007 (XML)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/C00022A_000007/1.44.xml",
+          "format": "XML",
+          "identifier": ""
+        },
+        {
+          "title": "Cubo estadístico. ISTAC:C00022A_000007 (JSON)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/C00022A_000007/1.44.json",
+          "format": "JSON",
+          "identifier": ""
+        }
+      ],
+      "score": 64,
+      "notes": [
+        "Incluye formatos reutilizables para prototipos y analisis.",
+        "Tiene varias distribuciones, senal de dataset mantenido o explotable.",
+        "Tematicas detectadas: Energia.",
+        "Publicador: A05003423."
+      ]
+    },
+    {
+      "id": "https://datos.canarias.es/catalogos/general/dataset/actividades-complementarias-inscritas-en-el-registro-general-turistico-de-canarias",
+      "title": "Actividades complementarias inscritas en el Registro General Turístico de Canarias",
+      "description": "Listado de Actividades complementarias inscritas en el Registro General Turístico de Canarias.",
+      "issued": "vie, 12 ene 2024 09:32:46 GMT+0000",
+      "modified": "jue, 26 nov 2026 00:30:17 GMT+0000",
+      "publisher": "A05003638",
+      "spatial": "Sin dato",
+      "themes": [
+        "Turismo"
+      ],
+      "keywords": [
+        "actividad",
+        "actividad complementaria",
+        "actividad turística",
+        "actividades",
+        "complementaria"
+      ],
+      "formats": [
+        "XLSX",
+        "JSON",
+        "CSV"
+      ],
+      "datasetUrl": "https://datos.gob.es/catalogo/a05003638-actividades-complementarias-inscritas-en-el-registro-general-turistico-de-canarias",
+      "distributions": [
+        {
+          "title": "Actividades complementarias inscritas en el Registro General Turístico de Canarias (XLSX)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/70c6c9b5-4781-4c22-9be3-0eb4c2c03218/resource/72daf59c-a859-4be6-8158-e79c200626f2/download/actividades-complementarias-inscritas-en-el-registro-general-turistico-de-canarias.xlsx",
+          "format": "XLSX",
+          "identifier": ""
+        },
+        {
+          "title": "Actividades complementarias inscritas en el Registro General Turístico de Canarias (JSON)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/70c6c9b5-4781-4c22-9be3-0eb4c2c03218/resource/29650e2d-0c0f-403d-b596-b62845987426/download/actividades-complementarias-inscritas-en-el-registro-general-turistico-de-canarias.json",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Actividades complementarias inscritas en el Registro General Turístico de Canarias (CSV)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/70c6c9b5-4781-4c22-9be3-0eb4c2c03218/resource/710650ac-a8ce-4d48-bc9c-ff168ca2b492/download/actividades-complementarias-inscritas-en-el-registro-general-turistico-de-canarias.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Diccionario de datos",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/70c6c9b5-4781-4c22-9be3-0eb4c2c03218/resource/c87c8c11-1844-4eb1-9e79-00a5bea7a50e/download/listado-de-actividades-complementarias-inscritos-en-el-registro-general-turistico-de-canarias.csv",
+          "format": "CSV",
+          "identifier": ""
+        }
+      ],
+      "score": 58,
+      "notes": [
+        "Incluye formatos reutilizables para prototipos y analisis.",
+        "Tiene varias distribuciones, senal de dataset mantenido o explotable.",
+        "Tematicas detectadas: Turismo.",
+        "Publicador: A05003638."
+      ]
+    },
+    {
+      "id": "https://datos.canarias.es/catalogos/general/dataset/actividades-de-turismo-activo-inscritas-en-el-registro-general-turistico-de-canarias",
+      "title": "Actividades de turismo activo inscritas en el Registro General Turístico de Canarias",
+      "description": "Listado de actividades de turismo activo inscritas en el Registro General Turístico de Canarias.",
+      "issued": "vie, 12 ene 2024 09:32:50 GMT+0000",
+      "modified": "jue, 26 nov 2026 00:30:21 GMT+0000",
+      "publisher": "A05003638",
+      "spatial": "Sin dato",
+      "themes": [
+        "Turismo"
+      ],
+      "keywords": [
+        "actividad turística",
+        "actividades",
+        "activo",
+        "turismo",
+        "turismo activo"
+      ],
+      "formats": [
+        "CSV",
+        "JSON",
+        "XLSX"
+      ],
+      "datasetUrl": "https://datos.gob.es/catalogo/a05003638-actividades-de-turismo-activo-inscritas-en-el-registro-general-turistico-de-canarias",
+      "distributions": [
+        {
+          "title": "Diccionario de datos",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/46d17de9-4644-4e3f-bc07-aadfca2a2758/resource/f254e28f-bbdd-4954-bbcc-795b3e4f57ef/download/listado-de-actividades-de-turismo-activo-inscritas-en-el-registro-general-turistico-de-canarias.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Actividades de Turismo Activo inscritas en el Registro General Turístico (JSON)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/46d17de9-4644-4e3f-bc07-aadfca2a2758/resource/0ba9d9df-c866-4cde-b881-550758a41908/download/actividades-de-turismo-activo-inscritas-en-el-registro-general-turistico.json",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Actividades de Turismo Activo inscritas en el Registro General Turístico (CSV)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/46d17de9-4644-4e3f-bc07-aadfca2a2758/resource/b56bdbed-8ce8-419d-ad78-78230cf20f65/download/actividades-de-turismo-activo-inscritas-en-el-registro-general-turistico.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Actividades de Turismo Activo inscritas en el Registro General Turístico (XLSX)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/46d17de9-4644-4e3f-bc07-aadfca2a2758/resource/6a98d38d-0682-47c1-839d-2d1039402246/download/actividades-de-turismo-activo-inscritas-en-el-registro-general-turistico.xlsx",
+          "format": "XLSX",
+          "identifier": ""
+        }
+      ],
+      "score": 58,
+      "notes": [
+        "Incluye formatos reutilizables para prototipos y analisis.",
+        "Tiene varias distribuciones, senal de dataset mantenido o explotable.",
+        "Tematicas detectadas: Turismo.",
+        "Publicador: A05003638."
+      ]
+    },
+    {
+      "id": "https://datos.canarias.es/catalogos/general/dataset/agencias-de-viaje-inscritas-en-el-registro-general-turistico-de-canarias",
+      "title": "Agencias de viaje inscritas en el Registro General Turístico de Canarias",
+      "description": "Listado de agencias de viaje inscritas en el Registro General Turístico de Canarias.",
+      "issued": "vie, 12 ene 2024 09:22:57 GMT+0000",
+      "modified": "jue, 26 nov 2026 00:40:27 GMT+0000",
+      "publisher": "A05003638",
+      "spatial": "Sin dato",
+      "themes": [
+        "Turismo"
+      ],
+      "keywords": [
+        "actividad turística",
+        "actividades",
+        "agencia",
+        "agencia de viajes",
+        "viajes"
+      ],
+      "formats": [
+        "JSON",
+        "CSV",
+        "XLSX"
+      ],
+      "datasetUrl": "https://datos.gob.es/catalogo/a05003638-agencias-de-viaje-inscritas-en-el-registro-general-turistico-de-canarias",
+      "distributions": [
+        {
+          "title": "Agencia de Viajes inscritas en el Registro General Turístico (JSON)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/8e57cc5d-8e83-4e3d-9049-950869b2948e/resource/5ad69a56-abdb-40f1-b185-c69b9294fe8e/download/agencia-de-viajes-inscritas-en-el-registro-general-turistico.json",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Agencia de Viajes inscritas en el Registro General Turístico (CSV)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/8e57cc5d-8e83-4e3d-9049-950869b2948e/resource/937453b8-c6bf-46e8-82d1-53957c215f47/download/agencia-de-viajes-inscritas-en-el-registro-general-turistico.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Diccionario de datos",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/8e57cc5d-8e83-4e3d-9049-950869b2948e/resource/355d6408-b7cc-4940-8c70-69272f49edeb/download/listado-de-agencias-de-viaje-inscritas-en-el-registro-general-turistico-de-canarias.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Agencia de Viajes inscritas en el Registro General Turístico (XLSX)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/8e57cc5d-8e83-4e3d-9049-950869b2948e/resource/2dbd5ab4-cdf4-4711-804b-4324f0d5c930/download/agencia-de-viajes-inscritas-en-el-registro-general-turistico.xlsx",
+          "format": "XLSX",
+          "identifier": ""
+        }
+      ],
+      "score": 58,
+      "notes": [
+        "Incluye formatos reutilizables para prototipos y analisis.",
+        "Tiene varias distribuciones, senal de dataset mantenido o explotable.",
+        "Tematicas detectadas: Turismo.",
+        "Publicador: A05003638."
+      ]
+    },
+    {
+      "id": "https://datos.canarias.es/catalogos/general/dataset/agencias-de-viaje-on-line-inscritas-en-el-registro-general-turistico-de-canarias",
+      "title": "Agencias de viaje on line inscritas en el Registro General Turístico de Canarias",
+      "description": "Agencias de viaje on line inscritas en el Registro General Turístico de Canarias.",
+      "issued": "vie, 12 ene 2024 09:23:01 GMT+0000",
+      "modified": "jue, 26 nov 2026 00:40:30 GMT+0000",
+      "publisher": "A05003638",
+      "spatial": "Sin dato",
+      "themes": [
+        "Turismo"
+      ],
+      "keywords": [
+        "actividad turística",
+        "actividades",
+        "agencia",
+        "agencia de viajes",
+        "viajes"
+      ],
+      "formats": [
+        "CSV",
+        "JSON",
+        "XLSX"
+      ],
+      "datasetUrl": "https://datos.gob.es/catalogo/a05003638-agencias-de-viaje-on-line-inscritas-en-el-registro-general-turistico-de-canarias",
+      "distributions": [
+        {
+          "title": "Diccionario de datos",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/e42bf818-67c4-4087-874b-2af738bcd1bb/resource/3fe4821d-093c-4150-bc9d-c57080eebad0/download/listado-de-agencias-de-viaje-on-line-inscritas-en-el-registro-general-turistico-de-canarias.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Agencia de Viajes ON LINE inscritas en el Registro General Turístico (JSON)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/e42bf818-67c4-4087-874b-2af738bcd1bb/resource/379099db-79dc-470e-93d5-67975e770066/download/agencia-de-viajes-on-line-inscritas-en-el-registro-general-turistico.json",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Agencia de Viajes ON LINE inscritas en el Registro General Turístico (XLSX)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/e42bf818-67c4-4087-874b-2af738bcd1bb/resource/cef56aee-9fc5-4f88-ba00-a73b13b1d5af/download/agencia-de-viajes-on-line-inscritas-en-el-registro-general-turistico.xlsx",
+          "format": "XLSX",
+          "identifier": ""
+        },
+        {
+          "title": "Agencia de Viajes ON LINE inscritas en el Registro General Turístico (CSV)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/e42bf818-67c4-4087-874b-2af738bcd1bb/resource/598c5a32-8610-482f-887e-8c3373a19cbb/download/agencia-de-viajes-on-line-inscritas-en-el-registro-general-turistico.csv",
+          "format": "CSV",
+          "identifier": ""
+        }
+      ],
+      "score": 58,
+      "notes": [
+        "Incluye formatos reutilizables para prototipos y analisis.",
+        "Tiene varias distribuciones, senal de dataset mantenido o explotable.",
+        "Tematicas detectadas: Turismo.",
+        "Publicador: A05003638."
+      ]
+    },
+    {
+      "id": "https://datos.canarias.es/catalogos/general/dataset/embarcaciones-de-observacion-de-cetaceos-inscritas-en-el-registro-general-turistico",
+      "title": "Embarcaciones de observación de cetáceos inscritas en el Registro General Turístico",
+      "description": "Listado de Embarcaciones de Observación de Cetáceos inscritas en el Registro General Turístico.",
+      "issued": "vie, 12 ene 2024 09:32:54 GMT+0000",
+      "modified": "jue, 26 nov 2026 00:30:24 GMT+0000",
+      "publisher": "A05003638",
+      "spatial": "Sin dato",
+      "themes": [
+        "Turismo"
+      ],
+      "keywords": [
+        "actividad turística",
+        "cetáceos",
+        "embarcaciones",
+        "observación de cetáceos"
+      ],
+      "formats": [
+        "CSV",
+        "JSON",
+        "XLSX"
+      ],
+      "datasetUrl": "https://datos.gob.es/catalogo/a05003638-embarcaciones-de-observacion-de-cetaceos-inscritas-en-el-registro-general-turistico1",
+      "distributions": [
+        {
+          "title": "Diccionario de datos",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/2d304e13-25d7-4500-aca9-83d28b4146dc/resource/ff25cf72-5af5-4f10-9f2a-2a74d417c0af/download/listado-de-actividades-de-observacion-de-cetaceos-inscritas-en-el-registro-general-turistico-de-.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Embarcaciones de observación de cetáceos inscritas en el Registro General Turístico (JSON)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/2d304e13-25d7-4500-aca9-83d28b4146dc/resource/66677dbe-40a1-4bb3-bae9-df8cc87cbd64/download/embarcaciones-de-observacion-de-cetaceos-inscritas-en-el-registro-general-turistico.json",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Embarcaciones de observación de cetáceos inscritas en el Registro General Turístico (XLSX)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/2d304e13-25d7-4500-aca9-83d28b4146dc/resource/577cd92b-82e6-4f44-856c-8971783648ed/download/embarcaciones-de-observacion-de-cetaceos-inscritas-en-el-registro-general-turistico.xlsx",
+          "format": "XLSX",
+          "identifier": ""
+        },
+        {
+          "title": "Embarcaciones de observación de cetáceos inscritas en el Registro General Turístico (CSV)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/2d304e13-25d7-4500-aca9-83d28b4146dc/resource/d844aa34-5525-4a94-9181-30bfad55db88/download/embarcaciones-de-observacion-de-cetaceos-inscritas-en-el-registro-general-turistico.csv",
+          "format": "CSV",
+          "identifier": ""
+        }
+      ],
+      "score": 58,
+      "notes": [
+        "Incluye formatos reutilizables para prototipos y analisis.",
+        "Tiene varias distribuciones, senal de dataset mantenido o explotable.",
+        "Tematicas detectadas: Turismo.",
+        "Publicador: A05003638."
+      ]
+    },
+    {
+      "id": "https://datos.canarias.es/catalogos/general/dataset/establecimientos-de-restauracion-inscritos-en-el-registro-general-turistico-de-canarias",
+      "title": "Establecimientos de restauración inscritos en el Registro General Turístico de Canarias",
+      "description": "Listado de establecimientos de restauración inscritos en el Registro General Turístico de Canarias.",
+      "issued": "mié, 13 dic 2023 12:34:15 GMT+0000",
+      "modified": "jue, 26 nov 2026 00:51:00 GMT+0000",
+      "publisher": "A05003638",
+      "spatial": "Sin dato",
+      "themes": [
+        "Turismo"
+      ],
+      "keywords": [
+        "actividad",
+        "actividad turística",
+        "actividades de restauración",
+        "establecimientos",
+        "restauración"
+      ],
+      "formats": [
+        "JSON",
+        "CSV",
+        "XLSX"
+      ],
+      "datasetUrl": "https://datos.gob.es/catalogo/a05003638-establecimientos-de-restauracion-inscritos-en-el-registro-general-turistico-de-canarias1",
+      "distributions": [
+        {
+          "title": "Establecimientos de restauración inscritos en el Registro General Turístico de Canarias. (JSON)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/f7e177cd-1b8a-448e-a37d-94f53fc8205a/resource/ce68c3b8-71e7-4d8e-89dd-5a9fe0b6ac64/download/establecimientos-de-restauracion-inscritos-en-el-registro-general-turistico-de-canarias.json",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Diccionario de datos",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/f7e177cd-1b8a-448e-a37d-94f53fc8205a/resource/9f56e332-66d1-413c-8e0a-893508dbd17f/download/diccionario_datos_establecimientos-de-restauracion.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Establecimientos de restauración inscritos en el Registro General Turístico de Canarias. (CSV)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/f7e177cd-1b8a-448e-a37d-94f53fc8205a/resource/18573636-d975-4a1a-ac77-cfa9d8b56b12/download/establecimientos-de-restauracion-inscritos-en-el-registro-general-turistico-de-canarias.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Establecimientos de restauración inscritos en el Registro General Turístico de Canarias. (XLSX)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/f7e177cd-1b8a-448e-a37d-94f53fc8205a/resource/5120da1a-4686-4bde-b55c-46644169f5d6/download/establecimientos-de-restauracion-inscritos-en-el-registro-general-turistico-de-canarias.xlsx",
+          "format": "XLSX",
+          "identifier": ""
+        }
+      ],
+      "score": 58,
+      "notes": [
+        "Incluye formatos reutilizables para prototipos y analisis.",
+        "Tiene varias distribuciones, senal de dataset mantenido o explotable.",
+        "Tematicas detectadas: Turismo.",
+        "Publicador: A05003638."
+      ]
+    },
+    {
+      "id": "https://datos.canarias.es/catalogos/general/dataset/establecimientos-extrahoteleros-de-tipologia-vivienda-vacacional-inscritos-en-el-registro",
+      "title": "Establecimientos extrahoteleros de tipología vivienda vacacional inscritos en el Registro General Turístico de Canarias",
+      "description": "Listado de establecimientos extrahoteleros de tipología vivienda vacacional inscritos en el Registro General Turístico de Canarias.",
+      "issued": "mié, 13 dic 2023 12:34:29 GMT+0000",
+      "modified": "jue, 26 nov 2026 00:52:15 GMT+0000",
+      "publisher": "A05003638",
+      "spatial": "Sin dato",
+      "themes": [
+        "Turismo"
+      ],
+      "keywords": [
+        "actividad turística",
+        "actividades",
+        "actividades extrahoteleras",
+        "establecimientos hoteleros",
+        "vacacional",
+        "viviendas vacacionales"
+      ],
+      "formats": [
+        "JSON",
+        "XLSX",
+        "CSV"
+      ],
+      "datasetUrl": "https://datos.gob.es/catalogo/a05003638-establecimientos-extrahoteleros-de-tipologia-vivienda-vacacional-inscritos-en-el-registro-general-turistico-de-canarias1",
+      "distributions": [
+        {
+          "title": "Establecimientos extrahoteleros de tipología vivienda vacacional inscritos en el Registro General Turístico de Canarias. (JSON)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/9f4355a2-d086-4384-ba72-d8c99aa2d544/resource/2507a1c1-acf6-4c6a-a3cc-1d414849d1c5/download/establecimientos-extrahoteleros-de-tipologia-vivienda-vacacional-inscritos-en-el-registro-gener.json",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Establecimientos extrahoteleros de tipología vivienda vacacional inscritos en el Registro General Turístico de Canarias. (XLSX)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/9f4355a2-d086-4384-ba72-d8c99aa2d544/resource/3b32402f-58e8-4170-8bc1-17f881fb6f61/download/establecimientos-extrahoteleros-de-tipologia-vivienda-vacacional-inscritos-en-el-registro-gener.xlsx",
+          "format": "XLSX",
+          "identifier": ""
+        },
+        {
+          "title": "Establecimientos extrahoteleros de tipología vivienda vacacional inscritos en el Registro General Turístico de Canarias. (CSV)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/9f4355a2-d086-4384-ba72-d8c99aa2d544/resource/8ff8cc43-c00b-4513-8f42-a5b961c579e1/download/establecimientos-extrahoteleros-de-tipologia-vivienda-vacacional-inscritos-en-el-registro-genera.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Diccionario de datos",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/9f4355a2-d086-4384-ba72-d8c99aa2d544/resource/07e101fc-ee77-4a0f-b1ae-b466dbb9e427/download/diccionario_datos_establecimientos-extrahoteleros-vivienda-vacacional.csv",
+          "format": "CSV",
+          "identifier": ""
+        }
+      ],
+      "score": 58,
+      "notes": [
+        "Incluye formatos reutilizables para prototipos y analisis.",
+        "Tiene varias distribuciones, senal de dataset mantenido o explotable.",
+        "Tematicas detectadas: Turismo.",
+        "Publicador: A05003638."
+      ]
+    },
+    {
+      "id": "https://datos.canarias.es/catalogos/general/dataset/establecimientos-extrahoteleros-sin-viviendas-vacacionales-inscritos-en-el-registro",
+      "title": "Establecimientos extrahoteleros sin viviendas vacacionales inscritos en el Registro General Turístico de Canarias",
+      "description": "Listado de establecimientos extrahoteleros sin viviendas vacacionales inscritos en el Registro General Turístico de Canarias.",
+      "issued": "vie, 12 ene 2024 09:16:14 GMT+0000",
+      "modified": "jue, 26 nov 2026 00:51:10 GMT+0000",
+      "publisher": "A05003638",
+      "spatial": "Sin dato",
+      "themes": [
+        "Turismo"
+      ],
+      "keywords": [
+        "actividad turística",
+        "actividades",
+        "actividades extrahoteleras",
+        "establecimientos hoteleros"
+      ],
+      "formats": [
+        "XLSX",
+        "JSON",
+        "CSV"
+      ],
+      "datasetUrl": "https://datos.gob.es/catalogo/a05003638-establecimientos-extrahoteleros-sin-viviendas-vacacionales-inscritos-en-el-registro-general-turistico-de-canarias1",
+      "distributions": [
+        {
+          "title": "Establecimientos extrahoteleros sin viviendas vacacionales inscritos en el Registro General Turístico de Canarias. (XLSX)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/1364104c-b86c-4ab9-8ef5-12fdf399aa01/resource/3c464663-3e73-4685-b181-f7b6ab0f0529/download/establecimientos-extrahoteleros-sin-viviendas-vacacionales-inscritos-en-el-registro-general-tur.xlsx",
+          "format": "XLSX",
+          "identifier": ""
+        },
+        {
+          "title": "Establecimientos extrahoteleros sin viviendas vacacionales inscritos en el Registro General Turístico de Canarias. (JSON)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/1364104c-b86c-4ab9-8ef5-12fdf399aa01/resource/94d0b931-9e96-45dc-a10f-7605a69c4050/download/establecimientos-extrahoteleros-sin-viviendas-vacacionales-inscritos-en-el-registro-general-tur.json",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Diccionario de datos",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/1364104c-b86c-4ab9-8ef5-12fdf399aa01/resource/8dc2389f-4fe0-466b-a686-4d47afd533c2/download/diccionario_datos_establecimientos-extrahoteleros-sin-viviendas-vacacionales.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Establecimientos extrahoteleros sin viviendas vacacionales inscritos en el Registro General Turístico de Canarias. (CSV)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/1364104c-b86c-4ab9-8ef5-12fdf399aa01/resource/d98c2617-db26-4d15-8ee4-3b2da1130bd0/download/establecimientos-extrahoteleros-sin-viviendas-vacacionales-inscritos-en-el-registro-general-turi.csv",
+          "format": "CSV",
+          "identifier": ""
+        }
+      ],
+      "score": 58,
+      "notes": [
+        "Incluye formatos reutilizables para prototipos y analisis.",
+        "Tiene varias distribuciones, senal de dataset mantenido o explotable.",
+        "Tematicas detectadas: Turismo.",
+        "Publicador: A05003638."
+      ]
+    },
+    {
+      "id": "https://datos.canarias.es/catalogos/general/dataset/establecimientos-hoteleros-inscritos-en-el-registro-general-turistico-de-canarias",
+      "title": "Establecimientos hoteleros inscritos en el Registro General Turístico de Canarias",
+      "description": "Listado de establecimientos hoteleros inscritos en el Registro General Turístico de Canarias.",
+      "issued": "mié, 13 dic 2023 12:34:21 GMT+0000",
+      "modified": "jue, 26 nov 2026 00:51:05 GMT+0000",
+      "publisher": "A05003638",
+      "spatial": "Sin dato",
+      "themes": [
+        "Turismo"
+      ],
+      "keywords": [
+        "actividad turística",
+        "actividades",
+        "actividades hoteleras",
+        "establecimientos hoteleros"
+      ],
+      "formats": [
+        "CSV",
+        "XLSX",
+        "JSON"
+      ],
+      "datasetUrl": "https://datos.gob.es/catalogo/a05003638-establecimientos-hoteleros-inscritos-en-el-registro-general-turistico-de-canarias1",
+      "distributions": [
+        {
+          "title": "Diccionario de datos",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/429db33d-cbce-4920-b1b6-b4dde9e5f90f/resource/7ff27379-f243-428a-9f7f-f5165aff0554/download/diccionario_datos_establecimientos-hoteleros.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Establecimientos hoteleros inscritos en el Registro General Turístico de Canarias. (XLSX)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/429db33d-cbce-4920-b1b6-b4dde9e5f90f/resource/eda77ef5-b5e3-4007-b10d-9b2b4906dd23/download/establecimientos-hoteleros-inscritos-en-el-registro-general-turistico-de-canarias.xlsx",
+          "format": "XLSX",
+          "identifier": ""
+        },
+        {
+          "title": "Establecimientos hoteleros inscritos en el Registro General Turístico de Canarias. (JSON)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/429db33d-cbce-4920-b1b6-b4dde9e5f90f/resource/d98f6ce7-e045-4d1b-9c8c-0b4233b4889a/download/establecimientos-hoteleros-inscritos-en-el-registro-general-turistico-de-canarias.json",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Establecimientos hoteleros inscritos en el Registro General Turístico de Canarias. (CSV)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/429db33d-cbce-4920-b1b6-b4dde9e5f90f/resource/87741d75-2ce2-4a45-8131-ad8263257664/download/establecimientos-hoteleros-inscritos-en-el-registro-general-turistico-de-canarias.csv",
+          "format": "CSV",
+          "identifier": ""
+        }
+      ],
+      "score": 58,
+      "notes": [
+        "Incluye formatos reutilizables para prototipos y analisis.",
+        "Tiene varias distribuciones, senal de dataset mantenido o explotable.",
+        "Tematicas detectadas: Turismo.",
+        "Publicador: A05003638."
+      ]
+    },
+    {
+      "id": "https://datos.canarias.es/catalogos/general/dataset/intermediadores-turisticos-inscritos-en-el-registro-general-turistico-de-canarias",
+      "title": "Intermediadores turísticos inscritos en el Registro General Turístico de Canarias",
+      "description": "Listado de intermediadores turísticos inscritos en el Registro General Turístico de Canarias.",
+      "issued": "vie, 12 ene 2024 09:22:53 GMT+0000",
+      "modified": "jue, 26 nov 2026 00:40:24 GMT+0000",
+      "publisher": "A05003638",
+      "spatial": "Sin dato",
+      "themes": [
+        "Turismo"
+      ],
+      "keywords": [
+        "actividad turística",
+        "actividades",
+        "intermediación",
+        "intermediadores",
+        "turísiticos"
+      ],
+      "formats": [
+        "CSV",
+        "JSON",
+        "XLSX"
+      ],
+      "datasetUrl": "https://datos.gob.es/catalogo/a05003638-intermediadores-turisticos-inscritos-en-el-registro-general-turistico-de-canarias",
+      "distributions": [
+        {
+          "title": "Intermediadores turísticos inscritos en el Registro General Turístico (CSV)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/e7a2e1a5-855d-480b-b865-6aa28314e04b/resource/31d139ce-886e-440c-a296-221a63f8f36c/download/intermediadores-turisticos-inscritos-en-el-registro-general-turistico.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Intermediadores turísticos inscritos en el Registro General Turístico (JSON)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/e7a2e1a5-855d-480b-b865-6aa28314e04b/resource/978e475b-519b-4c28-85ff-ab1aa858a405/download/intermediadores-turisticos-inscritos-en-el-registro-general-turistico.json",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Diccionario de datos",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/e7a2e1a5-855d-480b-b865-6aa28314e04b/resource/4d98a8e0-4f44-48af-ba88-f5add56cbe0e/download/listado-de-intermediadores-turisticos-inscritos-en-el-registro-general-turistico-de-canarias.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Intermediadores turísticos inscritos en el Registro General Turístico (XLSX)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/e7a2e1a5-855d-480b-b865-6aa28314e04b/resource/b2bbaa0b-75bf-409a-ad43-4ee10f032fd0/download/intermediadores-turisticos-inscritos-en-el-registro-general-turistico.xlsx",
+          "format": "XLSX",
+          "identifier": ""
+        }
+      ],
+      "score": 58,
+      "notes": [
+        "Incluye formatos reutilizables para prototipos y analisis.",
+        "Tiene varias distribuciones, senal de dataset mantenido o explotable.",
+        "Tematicas detectadas: Turismo.",
+        "Publicador: A05003638."
+      ]
+    },
+    {
+      "id": "https://datos.canarias.es/catalogos/general/dataset/intermediadores-turisticos-on-line-inscritos-en-el-registro-general-turistico-de-canaria",
+      "title": "Intermediadores turísticos on line inscritos en el Registro General Turístico de Canarias",
+      "description": "Listado de intermediadores turísticos on line inscritos en el Registro General Turístico de Canarias.",
+      "issued": "vie, 12 ene 2024 09:22:49 GMT+0000",
+      "modified": "jue, 26 nov 2026 00:40:19 GMT+0000",
+      "publisher": "A05003638",
+      "spatial": "Sin dato",
+      "themes": [
+        "Turismo"
+      ],
+      "keywords": [
+        "actividad turística",
+        "actividades",
+        "intermediación",
+        "intermediadores",
+        "turísiticos"
+      ],
+      "formats": [
+        "CSV",
+        "JSON",
+        "XLSX"
+      ],
+      "datasetUrl": "https://datos.gob.es/catalogo/a05003638-intermediadores-turisticos-on-line-inscritos-en-el-registro-general-turistico-de-canarias",
+      "distributions": [
+        {
+          "title": "Intermediadores turísticos ON LINE inscritos en el Registro General Turístico (CSV)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/296a0448-6f8a-4dfc-8ff5-c356431b183c/resource/31c7b81e-90f1-4ab7-ac9a-4d3012f59c9f/download/intermediadores-turisticos-on-line-inscritos-en-el-registro-general-turistico-de-canarias.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Diccionario de datos",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/296a0448-6f8a-4dfc-8ff5-c356431b183c/resource/bb325f7b-56f5-4a45-97d6-c23183c0769b/download/listado-de-intermediadores-turisticos-on-line-inscritos-en-el-registro-general-turistico-de-cana.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Intermediadores turísticos ON LINE inscritos en el Registro General Turístico (JSON)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/296a0448-6f8a-4dfc-8ff5-c356431b183c/resource/da651f08-754b-4e82-a3ae-67c786bf7b94/download/intermediadores-turisticos-on-line-inscritos-en-el-registro-general-turistico-de-canarias.json",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Intermediadores turísticos ON LINE inscritos en el Registro General Turístico (XLSX)",
+          "accessUrl": "https://datos.canarias.es/catalogos/general/dataset/296a0448-6f8a-4dfc-8ff5-c356431b183c/resource/dd89bda2-6616-43c8-9aa0-68dae52a1ebd/download/intermediadores-turisticos-on-line-inscritos-en-el-registro-general-turistico-de-canarias.xlsx",
+          "format": "XLSX",
+          "identifier": ""
+        }
+      ],
+      "score": 58,
+      "notes": [
+        "Incluye formatos reutilizables para prototipos y analisis.",
+        "Tiene varias distribuciones, senal de dataset mantenido o explotable.",
+        "Tematicas detectadas: Turismo.",
+        "Publicador: A05003638."
+      ]
+    },
+    {
+      "id": "https://datos.tenerife.es/datos/conjuntos-de-datos/afluencia-a-barranco-de-masca",
+      "title": "Afluencia a Barranco de Masca",
+      "description": "Información sobre la afluencia de personas por nacionalidades y edades al Barranco de Masca",
+      "issued": "jue, 18 abr 2024 06:09:21 GMT+0000",
+      "modified": "lun, 23 nov 2026 23:11:42 GMT+0000",
+      "publisher": "L03380011",
+      "spatial": "Sin dato",
+      "themes": [
+        "Cultura Ocio",
+        "Medio Ambiente",
+        "Turismo"
+      ],
+      "keywords": [
+        "Parque Rural de Teno"
+      ],
+      "formats": [
+        "JSON",
+        "CSV"
+      ],
+      "datasetUrl": "https://datos.gob.es/catalogo/l03380011-afluencia-a-barranco-de-masca",
+      "distributions": [
+        {
+          "title": "Diccionario de datos de Afluencia de acceso al Barranco de Masca por procedencia",
+          "accessUrl": "https://datos.tenerife.es/ckan/dataset/a0e5a1c8-19ef-4b7a-93b3-b46ea23ed305/resource/de45d71f-78ca-4811-9993-1a23be8fdc62/download/diccionario-de-datos-de-afluencia-de-acceso-al-barranco-de-masca-por-procedencia.json",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Afluencia de acceso al Barranco de Masca por procedencia",
+          "accessUrl": "https://datos.tenerife.es/ckan/dataset/a0e5a1c8-19ef-4b7a-93b3-b46ea23ed305/resource/b2c8cf63-2fa2-46d5-94e3-1cd7a3ec2152/download/afluencia-de-acceso-al-barranco-de-masca-por-procedencia.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Diccionario de datos de Denegaciones de acceso a Barranco de Masca",
+          "accessUrl": "https://datos.tenerife.es/ckan/dataset/a0e5a1c8-19ef-4b7a-93b3-b46ea23ed305/resource/ccfacfeb-e91c-4e70-bdbb-82663978944b/download/diccionario-de-datos-de-denegaciones-de-acceso-a-barranco-de-masca.json",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Afluencia de acceso al Barranco de Masca por procedencia",
+          "accessUrl": "https://datos.tenerife.es/ckan/dataset/a0e5a1c8-19ef-4b7a-93b3-b46ea23ed305/resource/451d5002-a00f-4ceb-b2d5-5244692f9340/download/afluencia-de-acceso-al-barranco-de-masca-por-procedencia.json",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Diccionario de datos de Afluencia de acceso al Barranco de Masca por edad",
+          "accessUrl": "https://datos.tenerife.es/ckan/dataset/a0e5a1c8-19ef-4b7a-93b3-b46ea23ed305/resource/8de8dffc-f72e-4723-8653-c643eb46d089/download/diccionario-de-datos-de-afluencia-de-acceso-al-barranco-de-masca-por-edad.json",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Afluencia de acceso al Barranco de Masca por edad",
+          "accessUrl": "https://datos.tenerife.es/ckan/dataset/a0e5a1c8-19ef-4b7a-93b3-b46ea23ed305/resource/d15b9cc9-ca13-44dd-b52d-8515995c586e/download/afluencia-de-acceso-al-barranco-de-masca-por-edad.csv",
+          "format": "CSV",
+          "identifier": ""
+        }
+      ],
+      "score": 56,
+      "notes": [
+        "Incluye formatos reutilizables para prototipos y analisis.",
+        "Tiene varias distribuciones, senal de dataset mantenido o explotable.",
+        "Tematicas detectadas: Cultura Ocio, Medio Ambiente, Turismo.",
+        "Publicador: L03380011."
+      ]
+    },
+    {
+      "id": "https://datos.tenerife.es/datos/conjuntos-de-datos/afluencia-de-acceso-en-embarcaciones-a-punta-de-teno-por-horas",
+      "title": "Afluencia de acceso en embarcaciones a Punta de Teno por horas",
+      "description": "Información por horas sobre las embarcaciones que acceden a Punta de Teno y el número de personas que van abordo de estas embarcaciones.",
+      "issued": "lun, 22 abr 2024 08:13:32 GMT+0000",
+      "modified": "lun, 23 nov 2026 23:02:17 GMT+0000",
+      "publisher": "L03380011",
+      "spatial": "Sin dato",
+      "themes": [
+        "Cultura Ocio",
+        "Medio Ambiente",
+        "Turismo"
+      ],
+      "keywords": [
+        "Parque Rural de Teno"
+      ],
+      "formats": [
+        "CSV",
+        "JSON"
+      ],
+      "datasetUrl": "https://datos.gob.es/catalogo/l03380011-afluencia-de-acceso-en-embarcaciones-a-punta-de-teno-por-horas",
+      "distributions": [
+        {
+          "title": "Afluencia de acceso en embarcaciones a Punta de Teno por horas del año 2019",
+          "accessUrl": "https://datos.tenerife.es/ckan/dataset/1e81b897-0ff7-4b78-87da-187afd1d7520/resource/c2ba7793-5f1d-4517-b83d-22868b0cf514/download/afluencia-de-acceso-en-embarcaciones-a-punta-de-teno-por-horas-del-ano-2019.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Afluencia de acceso en embarcaciones a Punta de Teno por horas del año 2017",
+          "accessUrl": "https://datos.tenerife.es/ckan/dataset/1e81b897-0ff7-4b78-87da-187afd1d7520/resource/0876c917-83c4-42d4-8fe5-3a0a04d0ee7a/download/afluencia-de-acceso-en-embarcaciones-a-punta-de-teno-por-horas-del-ano-2017.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Afluencia de acceso en embarcaciones a Punta de Teno por horas del año 2023",
+          "accessUrl": "https://datos.tenerife.es/ckan/dataset/1e81b897-0ff7-4b78-87da-187afd1d7520/resource/e60b8c50-58aa-42e4-bad7-b18d22e78dff/download/afluencia-de-acceso-en-embarcaciones-a-punta-de-teno-por-horas-del-ano-2023.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Afluencia de acceso en embarcaciones a Punta de Teno por horas del año 2020",
+          "accessUrl": "https://datos.tenerife.es/ckan/dataset/1e81b897-0ff7-4b78-87da-187afd1d7520/resource/d17024fe-0a07-4552-8f10-73e3a3095f16/download/afluencia-de-acceso-en-embarcaciones-a-punta-de-teno-por-horas-del-ano-2020.json",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Afluencia de acceso en embarcaciones a Punta de Teno por horas del año 2026",
+          "accessUrl": "https://datos.tenerife.es/ckan/dataset/1e81b897-0ff7-4b78-87da-187afd1d7520/resource/eeef60f7-1ee5-468f-9ba2-4d8ba9a8dc66/download/afluencia-de-acceso-en-embarcaciones-a-punta-de-teno-por-horas-del-ano-2026.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Afluencia de acceso en embarcaciones a Punta de Teno por horas del año 2023",
+          "accessUrl": "https://datos.tenerife.es/ckan/dataset/1e81b897-0ff7-4b78-87da-187afd1d7520/resource/a7f3ef7d-6a21-4862-8034-14161680baff/download/afluencia-de-acceso-en-embarcaciones-a-punta-de-teno-por-horas-del-ano-2023.json",
+          "format": "JSON",
+          "identifier": ""
+        }
+      ],
+      "score": 56,
+      "notes": [
+        "Incluye formatos reutilizables para prototipos y analisis.",
+        "Tiene varias distribuciones, senal de dataset mantenido o explotable.",
+        "Tematicas detectadas: Cultura Ocio, Medio Ambiente, Turismo.",
+        "Publicador: L03380011."
+      ]
+    },
+    {
+      "id": "https://datos.tenerife.es/datos/conjuntos-de-datos/afluencia-de-acceso-en-vehiculos-a-punta-de-teno-por-dias",
+      "title": "Afluencia de acceso en vehículos a Punta de Teno por días",
+      "description": "Información diaria sobre el número total de vehículos y personas distintas que visitan Punta de Teno en estos vehículos",
+      "issued": "lun, 22 abr 2024 04:04:50 GMT+0000",
+      "modified": "lun, 23 nov 2026 23:02:05 GMT+0000",
+      "publisher": "L03380011",
+      "spatial": "Sin dato",
+      "themes": [
+        "Cultura Ocio",
+        "Medio Ambiente",
+        "Turismo"
+      ],
+      "keywords": [
+        "Parque Rural de Teno"
+      ],
+      "formats": [
+        "JSON",
+        "CSV"
+      ],
+      "datasetUrl": "https://datos.gob.es/catalogo/l03380011-afluencia-de-acceso-en-vehiculos-a-punta-de-teno-por-dias",
+      "distributions": [
+        {
+          "title": "Afluencia de acceso en vehículos a Punta de Teno por días del año 2024",
+          "accessUrl": "https://datos.tenerife.es/ckan/dataset/d438c40e-948b-4479-9c5c-086dabc24d52/resource/2c28044b-4f7b-4fb5-a9f4-280b54b975d4/download/afluencia-de-acceso-en-vehiculos-a-punta-de-teno-por-dias-del-ano-2024.json",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Afluencia de acceso en vehículos a Punta de Teno por días del año 2022",
+          "accessUrl": "https://datos.tenerife.es/ckan/dataset/d438c40e-948b-4479-9c5c-086dabc24d52/resource/d72de879-046d-4b7b-a401-da0603e0d769/download/afluencia-de-acceso-en-vehiculos-a-punta-de-teno-por-dias-del-ano-2022.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Afluencia de acceso en vehículos a Punta de Teno por días del año 2022",
+          "accessUrl": "https://datos.tenerife.es/ckan/dataset/d438c40e-948b-4479-9c5c-086dabc24d52/resource/db2c4199-696e-4457-ae1f-b5d13e127557/download/afluencia-de-acceso-en-vehiculos-a-punta-de-teno-por-dias-del-ano-2022.json",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Afluencia de acceso en vehículos a Punta de Teno por días del año 2024",
+          "accessUrl": "https://datos.tenerife.es/ckan/dataset/d438c40e-948b-4479-9c5c-086dabc24d52/resource/8a9e6ffc-df5c-479f-9548-032084d38d04/download/afluencia-de-acceso-en-vehiculos-a-punta-de-teno-por-dias-del-ano-2024.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Afluencia de acceso en vehículos a Punta de Teno por días del año 2020",
+          "accessUrl": "https://datos.tenerife.es/ckan/dataset/d438c40e-948b-4479-9c5c-086dabc24d52/resource/b8384d04-7666-4431-a3db-dccdd79be4b8/download/afluencia-de-acceso-en-vehiculos-a-punta-de-teno-por-dias-del-ano-2020.json",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Afluencia de acceso en vehículos a Punta de Teno por días del año 2018",
+          "accessUrl": "https://datos.tenerife.es/ckan/dataset/d438c40e-948b-4479-9c5c-086dabc24d52/resource/f9f30932-ebb9-419f-b7f6-e79ba20cc4a3/download/afluencia-de-acceso-en-vehiculos-a-punta-de-teno-por-dias-del-ano-2018.csv",
+          "format": "CSV",
+          "identifier": ""
+        }
+      ],
+      "score": 56,
+      "notes": [
+        "Incluye formatos reutilizables para prototipos y analisis.",
+        "Tiene varias distribuciones, senal de dataset mantenido o explotable.",
+        "Tematicas detectadas: Cultura Ocio, Medio Ambiente, Turismo.",
+        "Publicador: L03380011."
+      ]
+    },
+    {
+      "id": "https://datos.tenerife.es/datos/conjuntos-de-datos/afluencia-de-acceso-en-vehiculos-a-punta-de-teno-por-horas",
+      "title": "Afluencia de acceso en vehículos a Punta de Teno por horas",
+      "description": "Información por horas sobre el número de vehículos y personas que ocupan estos vehículos en sus visitas a Punta de Teno",
+      "issued": "lun, 22 abr 2024 08:13:11 GMT+0000",
+      "modified": "lun, 23 nov 2026 23:02:02 GMT+0000",
+      "publisher": "L03380011",
+      "spatial": "Sin dato",
+      "themes": [
+        "Cultura Ocio",
+        "Medio Ambiente",
+        "Turismo"
+      ],
+      "keywords": [
+        "Parque Rural de Teno"
+      ],
+      "formats": [
+        "CSV",
+        "JSON"
+      ],
+      "datasetUrl": "https://datos.gob.es/catalogo/l03380011-afluencia-de-acceso-en-vehiculos-a-punta-de-teno-por-horas",
+      "distributions": [
+        {
+          "title": "Afluencia de acceso en vehículos a Punta de Teno por horas del año 2022",
+          "accessUrl": "https://datos.tenerife.es/ckan/dataset/abaae767-dca5-4ed7-a405-5410f50e7e81/resource/baa5bda3-bb07-41f0-aadd-5cc46e7eb889/download/afluencia-de-acceso-en-vehiculos-a-punta-de-teno-por-horas-del-ano-2022.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Afluencia de acceso en vehículos a Punta de Teno por horas del año 2023",
+          "accessUrl": "https://datos.tenerife.es/ckan/dataset/abaae767-dca5-4ed7-a405-5410f50e7e81/resource/097def2b-7210-44ee-a3be-d6f90150416e/download/afluencia-de-acceso-en-vehiculos-a-punta-de-teno-por-horas-del-ano-2023.json",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Afluencia de acceso en vehículos a Punta de Teno por horas del año 2024",
+          "accessUrl": "https://datos.tenerife.es/ckan/dataset/abaae767-dca5-4ed7-a405-5410f50e7e81/resource/3f0b547e-1bd2-437c-b792-3418feafee2c/download/afluencia-de-acceso-en-vehiculos-a-punta-de-teno-por-horas-del-ano-2024.json",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Afluencia de acceso en vehículos a Punta de Teno por horas del año 2025",
+          "accessUrl": "https://datos.tenerife.es/ckan/dataset/abaae767-dca5-4ed7-a405-5410f50e7e81/resource/42d30540-d080-46dd-961f-ed9445881d5b/download/afluencia-de-acceso-en-vehiculos-a-punta-de-teno-por-horas-del-ano-2025.json",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Afluencia de acceso en vehículos a Punta de Teno por horas del año 2021",
+          "accessUrl": "https://datos.tenerife.es/ckan/dataset/abaae767-dca5-4ed7-a405-5410f50e7e81/resource/85d7bea5-5637-47b6-827e-8f2dab5b4789/download/afluencia-de-acceso-en-vehiculos-a-punta-de-teno-por-horas-del-ano-2021.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Afluencia de acceso en vehículos a Punta de Teno por horas del año 2022",
+          "accessUrl": "https://datos.tenerife.es/ckan/dataset/abaae767-dca5-4ed7-a405-5410f50e7e81/resource/7b819f09-cdf4-42f1-aa22-74a333306c27/download/afluencia-de-acceso-en-vehiculos-a-punta-de-teno-por-horas-del-ano-2022.json",
+          "format": "JSON",
+          "identifier": ""
+        }
+      ],
+      "score": 56,
+      "notes": [
+        "Incluye formatos reutilizables para prototipos y analisis.",
+        "Tiene varias distribuciones, senal de dataset mantenido o explotable.",
+        "Tematicas detectadas: Cultura Ocio, Medio Ambiente, Turismo.",
+        "Publicador: L03380011."
+      ]
+    },
+    {
+      "id": "https://datos.canarias.es/catalogos/estadisticas/dataset/urn-siemac-org-siemac-metamac-infomodel-statisticalresources-dataset-istac-e31028b_000003",
+      "title": "Ejecución del presupuesto consolidado de ingresos y gastos de la Administración General de la Comunidad Autónoma según capítulos de la estructura económica y fases presupuestarias. Canarias por periodos",
+      "description": "En esta tabla se ofrecen datos de la ejecución del presupuesto consolidado de ingresos y gastos de la Administración General de la Comunidad Autónoma según capítulos de la estructura económica y fases presupuestarias. Las fases presupuestarias incluidas son el presupuesto inicial, el presupuesto definitivo, el presupuesto ejecutado, los ingresos y gastos líquidos del ejercicio corriente y los ingresos y gastos líquidos de ejercicios cerrados. Los datos son trimestrales entre julio de 2010 y junio de 2012, a partir de ahí, los datos son mensuales. La información hace referencia únicamente al territorio de Canarias, ofreciendo información del presupuesto consolidado de la Administración General de la Comunidad Autónoma. El presupuesto consolidado hace referencia a la compensación de las transferencias internas entre la Administración General de Canarias y otras administraciones u organismos públicos.",
+      "issued": "jue, 16 oct 2025 11:10:38 GMT+0000",
+      "modified": "lun, 23 nov 2026 11:57:19 GMT+0000",
+      "publisher": "A05003423",
+      "spatial": "Sin dato",
+      "themes": [
+        "Hacienda"
+      ],
+      "keywords": [
+        "Cubo estadístico",
+        "Statistical cube"
+      ],
+      "formats": [
+        "XLSX",
+        "CSV",
+        "JSON",
+        "XML"
+      ],
+      "datasetUrl": "https://datos.gob.es/catalogo/a05003423-ejecucion-del-presupuesto-consolidado-de-ingresos-y-gastos-de-la-administracion-general-de-la-comunidad-autonoma-segun-capitulos-de-la-estructura-economica-y-fases-presupuestarias-canarias-por-periodos1",
+      "distributions": [
+        {
+          "title": "Cubo estadístico. ISTAC:E31028B_000003 (XLSX)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E31028B_000003/1.14.xlsx",
+          "format": "XLSX",
+          "identifier": ""
+        },
+        {
+          "title": "Cubo estadístico. ISTAC:E31028B_000003 (HTML)",
+          "accessUrl": "https://www3.gobiernodecanarias.org/istac/statistical-visualizer/visualizer/data.html?resourceType=dataset&agencyId=ISTAC&resourceId=E31028B_000003&version=1.14",
+          "format": "SIN DATO",
+          "identifier": ""
+        },
+        {
+          "title": "Cubo estadístico. ISTAC:E31028B_000003 (CSV)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E31028B_000003/1.14.csv",
+          "format": "CSV",
+          "identifier": ""
+        },
+        {
+          "title": "Cubo estadístico. ISTAC:E31028B_000003 (JSONSTAT)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E31028B_000003/1.14.jsonstat",
+          "format": "JSON",
+          "identifier": ""
+        },
+        {
+          "title": "Cubo estadístico. ISTAC:E31028B_000003 (TSV)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E31028B_000003/1.14.tsv",
+          "format": "SIN DATO",
+          "identifier": ""
+        },
+        {
+          "title": "Cubo estadístico. ISTAC:E31028B_000003 (XML)",
+          "accessUrl": "https://datos.canarias.es/api/estadisticas/statistical-resources/v1.0/datasets/ISTAC/E31028B_000003/1.14.xml",
+          "format": "XML",
+          "identifier": ""
+        }
+      ],
+      "score": 52,
+      "notes": [
+        "Incluye formatos reutilizables para prototipos y analisis.",
         "Tiene varias distribuciones, senal de dataset mantenido o explotable.",
         "Tematicas detectadas: Hacienda.",
-        "Publicador: EA0028512.",
-        "Cobertura geografica principal: España."
+        "Publicador: A05003423."
       ]
     }
   ]
