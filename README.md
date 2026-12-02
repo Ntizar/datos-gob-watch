@@ -80,6 +80,27 @@ datos.gob.es API
 - ventana semanal por modificados:
   - `https://datos.gob.es/apidata/catalog/dataset/modified/begin/{YYYY-MM-DDTHH:mmZ}/end/{YYYY-MM-DDTHH:mmZ}.json?_sort=-modified&_pageSize=50&_page=0`
 
+### Enriquecido europeo (data.europa.eu)
+
+`scripts/enrich-europa.mjs` cruza cada dataset con su ficha en `data.europa.eu` y añade al payload:
+
+| Campo | Qué es |
+|---|---|
+| `europa.score` | calidad de metadatos MQA, 0–7,5 (la evalúa la Comisión con DCAT-AP) |
+| `europa.hvd` | marcado high-value dataset por la UE |
+| `europa.formats` | formatos reconstruidos desde `dcat:mediaType` + extensión de la URL |
+| `europa.url` | ficha pública en data.europa.eu |
+
+El emparejamiento es por `identifier` (URI del publicador, igual en ambos catálogos) con fallback por
+título, porque los registros sin `modified` en la ficha europea no aparecen en el índice paginado.
+
+Trampas que ya resuelve el módulo (medidas, no supuestas): sin `filter=dataset` la search API ignora
+las facetas en silencio; `quality_meas.scoring` NO es el MQA (son bandas 250/300/325/425); SPARQL
+por GET devuelve 414 con muchas URIs, así que va por POST; y en datos.gob.es `dct:format` suele
+apuntar al propio dataset, de modo que el formato se saca de `dcat:mediaType`.
+
+Si data.europa.eu no responde, el módulo devuelve `europa: null` y el digest se genera igual.
+
 ## Heurísticas de Ranking
 
 Suben más en ranking los datasets que traen:
@@ -87,6 +108,12 @@ Suben más en ranking los datasets que traen:
 - temáticas con potencial de producto
 - varias distribuciones
 - metadatos razonablemente completos
+
+El score final mezcla esa heurística (`baseScore`, 0–100) con la calidad europea:
+`score = 0,65 × baseScore + 0,35 × (MQA/7,5 × 100)`, más 4 puntos si el dataset es HVD.
+La heurística sola saturaba en 100 y dejaba el ranking en orden alfabético. Si un dataset no tiene
+ficha europea se imputa el MQA medio de la muestra, para que un registro sin verificar no adelante
+a uno verificado.
 
 ## Encaje con Ntizar
 

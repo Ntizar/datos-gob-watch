@@ -373,9 +373,13 @@
 
     function renderDigest(summary, windowLabel) {
       const digestList = document.getElementById("digest-list");
+      const europa = summary.europa || null;
       const lines = [
         summary.headline || "Sin resumen disponible.",
         `Ventana analizada: ${windowLabel}.`,
+        europa && europa.matched
+          ? `Calidad de metadatos: ${europa.scored} de ${europa.matched} datasets con ficha europea evaluada (MQA medio ${europa.meanMqa ?? "-"}/7.5)${europa.hvd ? `, ${europa.hvd} marcados como HVD` : ""}${europa.matched < summary.totalReviewed ? `. ${summary.totalReviewed - europa.matched} sin ficha en data.europa.eu` : ""}.`
+          : "data.europa.eu no ha devuelto fichas para esta ventana.",
         summary.topThemes && summary.topThemes.length
           ? `Tematicas mas repetidas: ${summary.topThemes.map((entry) => `${entry.label} (${entry.count})`).join(", ")}.`
           : "Sin tematicas destacadas todavia."
@@ -405,6 +409,12 @@
               <div class="dataset-meta">
                 <span class="badge badge-blue no-dot">${text(item.publisher)}</span>
                 <span class="badge badge-orange no-dot">${text(item.spatial)}</span>
+                ${item.europa && item.europa.score != null
+                  ? `<span class="badge badge-success no-dot" title="Calidad de metadatos DCAT-AP evaluada por data.europa.eu">Calidad UE ${item.europa.score}/7.5</span>`
+                  : ""}
+                ${item.europa && item.europa.hvd
+                  ? `<span class="badge badge-warning no-dot" title="High-value dataset de la Comision Europea">HVD UE</span>`
+                  : ""}
               </div>
               <h3>${text(item.title)}</h3>
             </div>
@@ -427,6 +437,7 @@
 
           <div class="card-actions">
             <a class="btn btn-primary btn-sm" href="${item.datasetUrl}" target="_blank" rel="noreferrer">Abrir dataset</a>
+            ${item.europa ? `<a class="btn btn-glass btn-sm" href="${item.europa.url}" target="_blank" rel="noreferrer">Ficha UE</a>` : ""}
             <span class="text-secondary">Actualizado: ${text(item.modified)}</span>
           </div>
         </article>

@@ -1,6 +1,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { enrichDatasets } from "./enrich-europa.mjs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -132,7 +133,7 @@ function normalizeDataset(item) {
   const publisher = formatName(formatLabelFromTail(item.publisher));
   const spatial = formatName(formatLabelFromTail(item.spatial));
   const notes = buildNotes({ formats, themes, publisher, spatial, distributions });
-  const score = computeScore({ formats, themes, distributions, publisher, spatial, keywords });
+  const baseScore = computeScore({ formats, themes, distributions, publisher, spatial, keywords });
 
   return {
     id: item.identifier || uriTail(item._about) || title,
@@ -147,9 +148,48 @@ function normalizeDataset(item) {
     formats,
     datasetUrl: item._about || "",
     distributions: distributions.slice(0, 6),
-    score,
+    score: baseScore,
+    baseScore,
+    europa: null,
     notes
   };
+}
+
+/**
+ * Score final: heurística propia (0-100) mezclada con el MQA europeo.
+ * La heurística sola saturaba en 100 y dejaba el ranking alfabético.
+ * Si el dataset no tiene ficha europea se imputa el MQA medio de la muestra:
+ * así un registro sin verificar no adelanta a uno verificado.
+ */
+function finalScore(item, imputedMqa = null) {
+  const base = item.baseScore ?? item.score ?? 0;
+  const europa = item.europa;
+  const mqa = europa?.score ?? imputedMqa;
+  if (mqa == null) return base;
+
+  const mqaPct = (mqa / 7.5) * 100;
+  const blended = base * 0.65 + mqaPct * 0.35;
+  const bonus = europa?.hvd ? 4 : 0;
+
+  return Math.min(100, Math.round(blended) + bonus);
+}
+
+function europaNotes(europa) {
+  if (!europa) return ["Sin ficha en data.europa.eu: su calidad de metadatos no se ha podido verificar."];
+
+  const notes = [];
+  if (europa.score != null) {
+    notes.push(`Calidad de metadatos MQA: ${europa.score}/7.5 (evaluacion DCAT-AP europea).`);
+  } else {
+    notes.push("data.europa.eu no ha evaluado aun la calidad de metadatos de este dataset.");
+  }
+  if (europa.hvd) {
+    notes.push("Marcado como high-value dataset por la Comision Europea (HVD).");
+  }
+  if (europa.formats?.length) {
+    notes.push(`Formatos verificados en la ficha europea: ${europa.formats.slice(0, 4).join(", ")}.`);
+  }
+  return notes;
 }
 
 function computeScore({ formats, themes, distributions, publisher, spatial, keywords }) {
@@ -228,7 +268,19 @@ async function fetchWeeklyDatasets() {
     if (!payload?.result?.next) break;
   }
 
-  const ranked = datasets
+  const enriched = await enrichDatasets(datasets);
+  const scoredMqa = enriched.map((item) => item.europa?.score).filter((value) => typeof value === "number");
+  const imputedMqa = scoredMqa.length
+    ? scoredMqa.reduce((sum, value) => sum + value, 0) / scoredMqa.length
+    : null;
+
+  const withScores = enriched.map((item) => ({
+    ...item,
+    score: finalScore(item, imputedMqa),
+    notes: [...europaNotes(item.europa), ...item.notes]
+  }));
+
+  const ranked = withScores
     .sort((a, b) => b.score - a.score || a.title.localeCompare(b.title, "es"))
     .slice(0, MAX_ITEMS);
 
@@ -243,8 +295,9 @@ async function fetchWeeklyDatasets() {
       label: `Ultimos 7 dias`
     },
     source: {
-      name: "datos.gob.es API",
-      url: `${API_BASE}/modified/begin/${startApi}/end/${endApi}.json?_sort=-modified&_pageSize=${PAGE_SIZE}&_page=0`
+      name: "datos.gob.es API + data.europa.eu (MQA)",
+      url: `${API_BASE}/modified/begin/${startApi}/end/${endApi}.json?_sort=-modified&_pageSize=${PAGE_SIZE}&_page=0`,
+      enrich: "https://data.europa.eu/api/hub/search + /api/mqa/cache"
     },
     summary,
     items: ranked
@@ -275,11 +328,22 @@ function buildSummary(items, topScore) {
     .slice(0, 4)
     .map(([label, count]) => ({ label, count }));
 
+  const scoredByEuropa = items.filter((item) => item.europa?.score != null);
+  const meanMqa = scoredByEuropa.length
+    ? Math.round((scoredByEuropa.reduce((sum, item) => sum + item.europa.score, 0) / scoredByEuropa.length) * 100) / 100
+    : null;
+
   return {
     totalReviewed: items.length,
     topScore,
     topFormats,
     topThemes,
+    europa: {
+      matched: items.filter((item) => item.europa).length,
+      scored: scoredByEuropa.length,
+      hvd: items.filter((item) => item.europa?.hvd).length,
+      meanMqa
+    },
     headline: items.length
       ? `Se han detectado ${items.length} datasets recientes con ${topFormats[0]?.label ?? "formatos reutilizables"} como formato dominante.`
       : "No se han detectado datasets recientes en la ventana actual."
