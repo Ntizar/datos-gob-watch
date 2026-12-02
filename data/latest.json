@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-02T13:02:03.195Z",
+  "generatedAt": "2026-12-02T13:06:04.087Z",
   "window": {
-    "start": "2026-11-25T13:01:54.974Z",
-    "end": "2026-12-02T13:01:54.974Z",
+    "start": "2026-11-25T13:05:57.690Z",
+    "end": "2026-12-02T13:05:57.690Z",
     "label": "Ultimos 7 dias"
   },
   "source": {
     "name": "datos.gob.es API + data.europa.eu (MQA)",
-    "url": "https://datos.gob.es/apidata/catalog/dataset/modified/begin/2026-11-25T13:01Z/end/2026-12-02T13:01Z.json?_sort=-modified&_pageSize=50&_page=0",
+    "url": "https://datos.gob.es/apidata/catalog/dataset/modified/begin/2026-11-25T13:05Z/end/2026-12-02T13:05Z.json?_sort=-modified&_pageSize=50&_page=0",
     "enrich": "https://data.europa.eu/api/hub/search + /api/mqa/cache"
   },
   "summary": {
